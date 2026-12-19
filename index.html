@@ -1,80 +1,113 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Arab Representation in Media</title>
-
-  <style>
-    body {
-      font-family: Georgia, serif;
-      max-width: 800px;
-      margin: 60px auto;
-      padding: 0 24px;
-      line-height: 1.7;
-      background: #f8f6f1;
-      color: #292929;
-    }
-    h1, h2 {
-      color: #234b45;
-    }
-    h1 {
-      font-size: 2.5rem;
-    }
-    section {
-      margin-top: 32px;
-    }
-    .course {
-      color: #666;
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Who Painted This Portrait?</title>
+<meta name="claude:search" content="A course portfolio about who gets to describe the Arab world. A picture-by-picture scroll story runs from 1896 to today, then drops away to reveal an interactive network of people above a timeline, with obvious and secret connections. Also holds a reflection, three reaction papers, a mini-paper and a research paper, with bibliographies and image credits. Like a museum website joined to a graph database or investigation board.">
+<meta name="claude:search" content="A course portfolio and interactive history site about who describes the Arabs, from 1896 to 2026. You scroll an illustrated story, then it falls away to show a draggable network map of people sitting above a timeline, with secret and obvious connections, search, filters and guided threads. Includes a reflection, five papers, bibliographies and image credits.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300..900&family=Caveat+Brush&family=Markazi+Text:wght@400..700&display=swap">
+<link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-  <header>
-    <h1>Arab Representation in Media</h1>
-    <p class="course">HIST 2281 — Portrait of the Arabs</p>
-  </header>
+<a class="skip" href="#board">Skip to the board</a>
+<header id="bar">
+  <a class="home" href="#cover">Who Painted This Portrait?</a>
+  <nav aria-label="Sections">
+    <a href="#reflection">Reflection</a>
+    <a href="#story">Story</a>
+    <a href="#papers">Papers</a>
+    <a href="#board">Board</a>
+    <a href="#sources">Sources</a>
+  </nav>
+  <button id="notesBtn" type="button" hidden>Hide draft notes</button>
+  <button id="findBtn" type="button" aria-keyshortcuts="/">Find</button>
+</header>
 
-  <section>
-    <h2>Project Overview</h2>
-    <p>
-      This research project examines how news media
-      represent Arabs and the Middle East through
-      headline choices, political framing, and
-      recurring stereotypes.
-    </p>
+<main>
+  <section id="cover"></section>
+  <section id="reflection"></section>
+  <section id="papers"></section>
+  <section id="story" aria-label="The story, 1896 to now"></section>
+
+  <section id="board" aria-label="The board: people, events and connections">
+    <div class="stage">
+      <div id="view" tabindex="0" role="application" aria-label="Map of people above a timeline. Drag to move, use plus and minus to zoom, and Tab to step through people and events.">
+        <div id="world">
+          <div id="lanes"></div>
+          <svg id="threads" aria-hidden="true"></svg>
+          <div id="axis"></div>
+          <div id="cards"></div>
+          <div id="nodes"></div>
+          <div id="tags" aria-hidden="true"></div>
+        </div>
+      </div>
+      <div id="top"><div id="tools">
+        <div class="seg" role="group" aria-label="Which connections to show">
+          <button type="button" data-mode="all" aria-pressed="true">All</button>
+          <button type="button" data-mode="open" aria-pressed="false"><i class="line"></i>Obvious</button>
+          <button type="button" data-mode="secret" aria-pressed="false"><i class="line stitch"></i>Secret</button>
+        </div>
+        <label class="pick"><span>Follow a thread</span><select id="threadPick"></select></label>
+        <button type="button" id="addBtn">Add to this</button>
+      </div>
+      <div id="legend" role="group" aria-label="Show or hide groups"></div></div>
+      <div id="dock">
+        <div id="jump" role="group" aria-label="Jump to a year"></div>
+        <div class="zoom" role="group" aria-label="Zoom">
+          <button type="button" data-zoom="out" aria-label="Zoom out">−</button>
+          <button type="button" data-zoom="in" aria-label="Zoom in">+</button>
+          <button type="button" data-zoom="all">See it all</button>
+          <button type="button" data-zoom="tidy">Tidy up</button>
+        </div>
+        <div class="leave"><a href="#story">Back to the story</a><a href="#sources">On to the sources</a></div>
+      </div>
+      <aside id="panel" hidden aria-live="polite"></aside>
+      <div id="wall" aria-hidden="true"><div class="plane"><p>That was the story in order.<br>Now step back from it.</p></div></div>
+    </div>
   </section>
 
-  <section>
-    <h2>Research Focus</h2>
-    <p>
-      The project compares 18 headlines from the Wall
-      Street Journal, Al Jazeera English, and Al Jazeera
-      Arabic. It draws on Jack Shaheen’s analysis of
-      media stereotypes and James Zogby’s discussion
-      of myths about Arab identity.
-    </p>
-  </section>
+  <section id="sources"></section>
+</main>
 
-  <section>
-    <h2>Key Findings</h2>
-    <p>
-      The headlines frequently emphasize violence and
-      political conflict. The research explores how
-      these patterns can reinforce narrow perceptions
-      of Arab life while also identifying examples
-      that challenge familiar stereotypes.
-    </p>
-  </section>
+<nav id="rail" aria-label="Years in the story"></nav>
+<article id="reader" role="dialog" aria-modal="true" aria-labelledby="readerTitle" hidden></article>
 
-  <section>
-    <h2>Academic Themes</h2>
-    <p>
-      Media representation, historical identity,
-      stereotyping, journalism, and the distinction
-      between Arab and Muslim identities.
-    </p>
-  </section>
+<dialog id="find" aria-label="Find anything">
+  <form method="dialog"><label for="q">Find a person, event, paper or picture</label><div class="row"><input id="q" type="search" autocomplete="off" placeholder="Try Dayan, 1948 or Falastin"><button>Close</button></div></form>
+  <ul id="hits"></ul>
+</dialog>
+
+<dialog id="add" aria-label="Add to this board">
+  <form id="addForm">
+    <div class="row"><h2>Add to this board</h2><button type="button" data-close>Close</button></div>
+    <p>Every entry needs a source. Your addition shows up on your own screen right away. To add it for everyone, copy the line you get and paste it into data.js.</p>
+    <div class="two">
+      <label>What is it?<select id="aKind"><option value="person">A person or group</option><option value="event">An event</option></select></label>
+      <label>Side<select id="aSide"></select></label>
+      <label>Name<input id="aName" required maxlength="60"></label>
+      <label>Year<input id="aYear" required type="number" min="1800" max="2100"></label>
+    </div>
+    <label>What should people know?<textarea id="aText" required rows="3" maxlength="600"></textarea></label>
+    <div class="two">
+      <label>Connect to<select id="aTo"></select></label>
+      <label>How? A few words<input id="aHow" required maxlength="40" placeholder="wrote to"></label>
+      <label>Source title<input id="aSrc" required></label>
+      <label>Source link<input id="aUrl" required type="url" placeholder="https://"></label>
+    </div>
+    <label class="check"><input id="aSecret" type="checkbox"> This connection was secret or is rarely mentioned</label>
+    <button class="go">Put it on the board</button>
+    <div id="aOut" hidden><p>It’s on your board. Paste this into data.js to keep it for everyone:</p><pre></pre><button type="button" id="aCopy">Copy</button> <button type="button" id="aClear">Remove my additions</button></div>
+  </form>
+</dialog>
+
+<noscript><p style="padding:80px 24px">This portfolio needs JavaScript to draw the story and the board. Please turn it on and reload.</p></noscript>
+<script src="data.js"></script>
+<script src="papers.js"></script>
+<script src="app.js"></script>
+<!-- keeps what someone typed if a new version loads while the page is open -->
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
 </html>
