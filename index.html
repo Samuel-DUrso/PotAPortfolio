@@ -4,8 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Who Painted This Portrait?</title>
-<meta name="claude:search" content="A course portfolio about who gets to describe the Arab world. A picture-by-picture scroll story runs from 1896 to today, then drops away to reveal an interactive network of people above a timeline, with obvious and secret connections. Also holds a reflection, three reaction papers, a mini-paper and a research paper, with bibliographies and image credits. Like a museum website joined to a graph database or investigation board.">
-<meta name="claude:search" content="A course portfolio and interactive history site about who describes the Arabs, from 1896 to 2026. You scroll an illustrated story, then it falls away to show a draggable network map of people sitting above a timeline, with secret and obvious connections, search, filters and guided threads. Includes a reflection, five papers, bibliographies and image credits.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300..900&family=Caveat+Brush&family=Markazi+Text:wght@400..700&display=swap">
@@ -17,12 +15,11 @@
   <a class="home" href="#cover">Who Painted This Portrait?</a>
   <nav aria-label="Sections">
     <a href="#reflection">Reflection</a>
-    <a href="#story">Story</a>
     <a href="#papers">Papers</a>
+    <a href="#story">Story</a>
     <a href="#board">Board</a>
     <a href="#sources">Sources</a>
   </nav>
-  <button id="notesBtn" type="button" hidden>Hide draft notes</button>
   <button id="findBtn" type="button" aria-keyshortcuts="/">Find</button>
 </header>
 
@@ -65,7 +62,7 @@
         <div class="leave"><a href="#story">Back to the story</a><a href="#sources">On to the sources</a></div>
       </div>
       <aside id="panel" hidden aria-live="polite"></aside>
-      <div id="wall" aria-hidden="true"><div class="plane"><p>That was the story in order.<br>Now step back from it.</p></div></div>
+      <div id="wall" aria-hidden="true"><div class="plane"><p>The board</p></div></div>
     </div>
   </section>
 
@@ -107,7 +104,5 @@
 <script src="data.js"></script>
 <script src="papers.js"></script>
 <script src="app.js"></script>
-<!-- keeps what someone typed if a new version loads while the page is open -->
-<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
 </html>

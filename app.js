@@ -1,7 +1,7 @@
 // Draws the whole site from data.js (pictures, people, events, connections) and papers.js (the writing).
 // You should not need to change this file to add content.
 {
-const D = window.PORTFOLIO, PAPERS = window.PAPERS, IMG = 'images/';
+const D = window.PORTFOLIO, PAPERS = window.PAPERS.filter(p => p.body.length), IMG = 'images/';
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
 const clamp = (v, a, b) => Math.min(b, Math.max(a, v)), lerp = (a, b, t) => a + (b - a) * t;
@@ -10,10 +10,10 @@ const nav = (how, url) => { try { history[how](null, '', url); } catch {} }; // 
 const still = matchMedia('(prefers-reduced-motion: reduce)').matches, coarse = matchMedia('(pointer: coarse)').matches;
 const MONTHS = ['', 'January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 const day = e => e.when || [e.date[1] && MONTHS[e.date[1]] + (e.date[2] ? ' ' + e.date[2] + ',' : ''), e.date[0]].filter(Boolean).join(' ');
+const minutes = p => Math.max(1, Math.round(p.body.map(b => b.h || '').join(' ').replace(/<[^>]+>/g, ' ').split(/\s+/).length / 230));
 const paper = id => PAPERS.find(p => p.id === id);
 const image = f => D.images.find(i => i.file === f);
 document.documentElement.classList.toggle('coarse', coarse);
-document.body.classList.toggle('notes', !!D.draftNotes);
 
 /* ---------- visitors' own additions, kept in their browser only ---------- */
 const KEY = 'portrait-additions';
@@ -26,16 +26,16 @@ add(mine);
 const cover = D.scenes.find(s => s.id === 's-1911');
 $('#cover').innerHTML = `<div class="words"><h1>${esc(D.title)}</h1><p class="ar" lang="ar">${esc(D.arabic)}</p><p class="sub">${esc(D.subtitle)}</p>
   <div class="acts"><a class="btn" href="#reflection">Start reading</a><a class="btn" href="#board">Go to the board</a></div></div>
-  <figure><div class="print"><img src="${IMG + cover.image}" alt="${esc(cover.alt)}"></div><figcaption class="plate"><b>Who made this picture?</b>${esc(cover.made)} Falastin, Jaffa.</figcaption></figure>`;
+  <figure><div class="print"><img src="${IMG + cover.image}" alt="${esc(cover.alt)}"></div><figcaption class="plate"><b>Who made this picture?</b>${esc(image(cover.image).title)}. ${esc(cover.made)}</figcaption></figure>`;
 
 let body = window.REFLECTION.map(p => `<p>${esc(p)}</p>`).join('');
 for (const q of ['You have to actively seek repressed voices and question representations that seem obvious.', 'the people being portrayed are not the ones doing the portraying', 'my “Portrait of the Arabs” was painted neither by an Arab nor by me'])
   body = body.replace(esc(q), `<mark>${esc(q)}</mark>`);
 $('#reflection').innerHTML = `<header><h2>Painted neither by an Arab nor by me</h2><p>My course reflection, and the way into everything that follows.</p></header>
-  <div class="body">${body}${D.visualChoices.length ? D.visualChoices.map(p => `<p>${esc(p)}</p>`).join('') : `<div class="note box"><b>Still to write: your visual choices</b>The assignment asks the reflection to cover your pictures too. Why did you choose these images? What do they say about the Arab world? Do they confirm or push back on stereotypes? What should an outsider take away? Add your answer to visualChoices in data.js and this box disappears.</div>`}</div>`;
+  <div class="body">${body}${D.visualChoices.map(p => `<p>${esc(p)}</p>`).join('')}</div>`;
 
-$('#papers').innerHTML = `<h2>Five papers, one question</h2><p>Who is doing the describing? Each paper also opens from the point in the story where it belongs.</p>
-  <ol>${PAPERS.map(p => `<li><a href="#paper-${p.id}"><span>${p.kind}${p.week ? ', ' + p.week : ''}</span><strong>${p.title}</strong><span>${Math.max(1, Math.round(p.words / 230))} min</span><em>${p.sub}</em></a></li>`).join('')}</ol>`;
+$('#papers').innerHTML = `<h2>${PAPERS.length > 1 ? 'My papers' : 'My paper'}</h2>
+  <ol>${PAPERS.map(p => `<li><a href="#paper-${p.id}"><span>${p.kind}${p.week ? ', ' + p.week : ''}</span><strong>${p.title}</strong><span>${minutes(p)} min</span><em>${p.sub}</em></a></li>`).join('')}</ol>`;
 
 const refs = p => p.body.filter(b => b.t === 'refs').flatMap(b => b.items);
 $('#sources').innerHTML = `<h2>Where everything came from</h2>
@@ -43,8 +43,6 @@ $('#sources').innerHTML = `<h2>Where everything came from</h2>
   <h3>Bibliographies</h3>${PAPERS.map(p => `<details><summary>${p.title} (${refs(p).length})</summary><ul class="refs">${refs(p).map(r => `<li>${r}</li>`).join('')}</ul></details>`).join('')}
   <details><summary>The board (${Object.keys(D.sources).length})</summary><ul class="refs">${Object.values(D.sources).map(([t, u]) => `<li><a href="${esc(u)}">${esc(t)}</a></li>`).join('')}</ul></details>
   <h3>Image credits</h3><ul class="credits">${D.images.map(i => `<li><img loading="lazy" src="${IMG + i.file}" alt=""><b>${esc(i.title)}</b>${esc(i.by)}. ${esc(i.license)}. <a href="${esc(i.link)}">Wikimedia Commons</a></li>`).join('')}</ul>
-  <h3>How this was made</h3>
-  <p>The course reflection and the first reaction paper are the student’s own writing; the paper was revised with help from Claude (Anthropic), an AI model. The other four papers began as drafts by Claude. Claude also built this site and wrote the first version of the text on the story and the board. The typefaces are Alexandria and Markazi Text, both drawn for Arabic and Latin together.</p>
   <h3>Build on it</h3>
   <p>The board is meant to grow. “Add to this” on the board lets you try a new person or event and gives you the line to share. Every entry needs a source.</p><p><a class="btn" href="#board">Back to the board</a></p>`;
 
@@ -56,10 +54,10 @@ $('#story').innerHTML = D.scenes.map((s, i) => {
   const on = s.image ? landing(s.image) : 'six-stories', ps = (s.papers || [s.paper]).filter(Boolean);
   const acts = `<div class="acts">${ps.map(p => `<a class="btn" href="#paper-${p}">Read “${paper(p).title}”</a>`).join('')}${on && s.year !== 'Now' ? `<a class="btn" href="#on-${on}">See it on the board</a>` : ''}</div>`;
   const head = `<p class="yr">${esc(s.year)}</p>${s.name ? `<h3 class="${s.name.length > 22 ? 'long' : Math.max(...s.name.split(/[ -]/).map(w => w.length)) > 11 ? 'word' : ''}">${esc(s.name)}</h3>` : '<h3 class="long">No name at all</h3>'}${s.by ? `<p class="by">${esc(s.by)}</p>` : '<p class="by"></p>'}`;
-  if (s.full) return `<section class="scene full f-${s.field}" id="${s.id}"><img src="${IMG + s.image}" alt="${esc(s.alt)}"><div class="say">${head}<div class="right"><p class="txt">${esc(s.text)}</p>${plate(s.made)}<br>${acts}</div></div></section>`;
+  if (s.full) return `<section class="scene full f-${s.field}" id="${s.id}"><img src="${IMG + s.image}" alt="${esc(s.alt)}"><div class="say">${head}<div class="right">${s.text ? `<p class="txt">${esc(s.text)}</p>` : ''}${plate(s.made)}<br>${acts}</div></div></section>`;
   const pic = !s.image ? `<figure><div class="empty" role="img" aria-label="An empty picture frame"></div>${plate(s.empty, 'Who is missing from this picture?')}</figure>`
     : s.second ? `<div class="pair">${fig(s)}${fig(s.second)}</div>` : fig(s);
-  return `<section class="scene f-${s.field} ${s.wide || s.second ? 'wide' : ''} ${i % 2 ? 'flip' : ''}" id="${s.id}"><div class="say">${head}<p class="txt">${esc(s.text)}</p>${s.from ? `<p class="plate">${esc(s.from)}</p><br>` : ''}${acts}</div>${pic}</section>`;
+  return `<section class="scene f-${s.field} ${s.wide || s.second ? 'wide' : ''} ${i % 2 ? 'flip' : ''}" id="${s.id}"><div class="say">${head}${s.text ? `<p class="txt">${esc(s.text)}</p>` : ''}${s.from ? `<p class="plate">${esc(s.from)}</p><br>` : ''}${acts}</div>${pic}</section>`;
 }).join('');
 const scenes = $$('.scene');
 $('#rail').innerHTML = D.scenes.map(s => `<a href="#${s.id}">${esc(s.year)}</a>`).join('');
@@ -75,6 +73,7 @@ let N, EV, E, W, H, AXIS, scaleX, els = {};
 function layout() {
   [CARD_W, CARD_H, LANES] = compact ? [36, 36, SHORT] : [292, 122, LONG];
   const yearOf = p => p.when, people = D.people, side = p => p.side === 'papers' ? 'tellers' : p.side;
+  LANES = LANES.filter(([s]) => people.some(p => side(p) === s));
   const years = [...new Set([...people.map(yearOf), ...D.events.map(e => e.date[0])])].sort((a, b) => a - b);
   // a year gets as much room as its busiest row needs, so adding entries widens it by itself
   const need = y => {
@@ -226,9 +225,9 @@ function select(id, { move = true, keepTrail = false } = {}) {
     const sec = lines.filter(l => l.secret), open = lines.filter(l => !l.secret), im = t.image && image(t.image);
     const year = l => EV[l.b] ? EV[l.b].date[0] : 0, by = (a, b) => (a.ev || 0) - (b.ev || 0) || year(a) - year(b);
     panel(`${t.image ? `<img class="pic" src="${IMG + t.image}" alt="${esc(im?.title)}" style="object-position:${t.focus || '50% 25%'}">` : ''}<div class="in"><h2>${esc(t.name || t.title)}</h2>
-      <p class="meta" style="--c:${color(t.side)}">${esc(N[id] ? t.years : day(t))}<span>${esc(D.sides[t.side]?.name)}</span></p><p>${esc(t.about || t.text)}</p>${cites(t.src)}${im ? `<p class="src">Picture: ${esc(im.title)}. ${esc(im.by)}. ${esc(im.license)}.</p>` : ''}
+      <p class="meta" style="--c:${color(t.side)}">${esc(N[id] ? t.years : day(t))}<span>${esc(D.sides[t.side]?.name)}</span></p>${t.about || t.text ? `<p>${esc(t.about || t.text)}</p>` : ''}${cites(t.src)}${im ? `<p class="src">Picture: ${esc(im.title)}. ${esc(im.by)}. ${esc(im.license)}.</p>` : ''}
       ${t.paper ? `<p><a class="btn solid" href="#paper-${t.paper}">Read the paper</a></p>` : ''}
-      ${sec.length ? `<h3>Secret or overlooked</h3><ul>${sec.sort(by).map(l => listItem(l, id)).join('')}</ul>` : ''}${open.length ? `<h3>${N[id] ? 'Obvious connections' : 'Who was involved'}</h3><ul>${open.sort(by).map(l => listItem(l, id)).join('')}</ul>` : ''}</div>`);
+      ${sec.length ? `<h3>Secret or overlooked</h3><ul>${sec.sort(by).map(l => listItem(l, id)).join('')}</ul>` : ''}${open.length ? `<h3>${N[id] ? (sec.length ? 'Obvious connections' : 'Connections') : 'Who was involved'}</h3><ul>${open.sort(by).map(l => listItem(l, id)).join('')}</ul>` : ''}</div>`);
     nav('replaceState', '#on-' + id);
   }
   if (move) show(id);
@@ -306,12 +305,14 @@ function filter() {
   for (const l of E) { const o = off(l.a) || off(l.b); l.el.classList.toggle('off', o); l.hit && (l.hit.style.display = o ? 'none' : ''); }
   tags();
 }
-$('#legend').innerHTML = Object.entries(D.sides).map(([k, s]) => `<button type="button" data-side="${k}" aria-pressed="true" title="Show or hide: ${esc(s.name)}" style="--c:${s.color}">${esc(s.short || s.name)}</button>`).join('');
+$('#legend').innerHTML = Object.entries(D.sides).filter(([k]) => [...D.people, ...D.events].some(x => x.side === k)).map(([k, s]) => `<button type="button" data-side="${k}" aria-pressed="true" title="Show or hide: ${esc(s.name)}" style="--c:${s.color}">${esc(s.short || s.name)}</button>`).join('');
 $('#legend').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; const k = b.dataset.side, on = hiddenSides.has(k); on ? hiddenSides.delete(k) : hiddenSides.add(k); b.setAttribute('aria-pressed', on); filter(); });
 $('#threadPick').innerHTML = '<option value="">Follow a thread</option>' + D.threads.map(t => `<option value="${t.id}">${esc(t.title)}</option>`).join('');
+$('.pick').hidden = !D.threads.length; $('.seg').hidden = !D.links.some(l => l.secret) && !D.events.some(e => e.who.some(w => w[2]));
 $('#threadPick').addEventListener('change', e => { const t = D.threads.find(t => t.id === e.target.value); if (!t) return clear(); trail = { t, i: 0 }; step(0); e.target.value = t.id; });
 $('#tools').addEventListener('click', e => { const m = e.target.closest('[data-mode]'); if (!m) return; world.dataset.mode = m.dataset.mode; $$('[data-mode]', $('#tools')).forEach(b => b.setAttribute('aria-pressed', b === m)); for (const l of E) if (l.hit) l.hit.style.pointerEvents = (m.dataset.mode === 'secret' && !l.secret) || (m.dataset.mode === 'open' && l.secret) ? 'none' : ''; });
-$('#jump').innerHTML = [1896, 1917, 1936, 1948, 1967, 1977, 1993, 2026].map(y => `<button type="button" data-y="${y}">${y}</button>`).join('');
+const stops = [...new Set(D.events.map(e => e.date[0]))].sort((a, b) => a - b).reduce((s, y) => s.length && y - s[s.length - 1] < 5 ? s : [...s, y], []);
+$('#jump').innerHTML = stops.map(y => `<button type="button" data-y="${y}">${y}</button>`).join('');
 $('#dock').addEventListener('click', e => {
   const y = e.target.dataset.y, z = e.target.dataset.zoom;
   if (y) { const spot = () => bound({ ...home(), k: Math.max(cam.k, homeK()), x: scaleX(+y) - 160 }); compact ? gather(false, spot) : fly(spot()); }
@@ -344,7 +345,7 @@ function drop(p) {
   plane.style.transform = `perspective(1100px) translateY(${g * 46}vh) translateZ(${-g * 2600}px) rotateX(${f * 62}deg)`; plane.style.opacity = 1 - clamp((f - .72) / .28, 0, 1);
   const bar = view.offsetTop;
   tiles.forEach((t, i) => {
-    const n = N[t.id], e = EV[t.id], q = ease(clamp((p - .16 - t.d * .16) / .44, 0, 1)); if (!n && !e) return;
+    const n = N[t.id], e = EV[t.id], q = ease(clamp((p - .16 - t.d * .16) / .44, 0, 1)); if (!n && !e) { t.im.style.cssText = `width:${t.w}px;height:${t.h}px;transform:translate(${t.x}px,${t.y + q * innerHeight}px) rotate(${q * (i % 2 ? 14 : -14)}deg);opacity:${1 - q};z-index:1`; return; } // no place on the board: it falls away
     const r = n ? { w: 76, h: 76, x: n.x - 38, y: n.y - 38 } : { w: Math.min(66, CARD_W), h: CARD_H, x: e.left, y: e.top };
     const tx = (r.x - cam.x) * cam.k, ty = (r.y - cam.y) * cam.k + bar, w = lerp(t.w, r.w * cam.k, q), hh = lerp(t.h, r.h * cam.k, q), arc = Math.sin(q * Math.PI);
     t.im.style.cssText = `width:${w}px;height:${hh}px;transform:translate(${lerp(t.x, tx, q)}px,${lerp(t.y, ty, q) - arc * innerHeight * .12}px) rotate(${arc * (i % 2 ? 9 : -9)}deg);border-radius:${n && n.kind === 'person' ? q * 50 : 0}%;opacity:${p > .78 ? 1 - clamp((p - .78) / .05, 0, 1) : 1};z-index:${q > 0 ? 4 : 1}`;
@@ -371,7 +372,7 @@ function jump(y) { frozen = Math.abs(scrollY - y) > 1; scrollTo({ top: y, behavi
 
 /* ---------- reading a paper ---------- */
 const block = b => ({
-  p: () => `<p>${b.h}</p>`, h2: () => `<h2>${b.h}</h2>`, h3: () => `<h3>${b.h}</h3>`, note: () => `<p class="note box">${b.h}</p>`,
+  p: () => `<p>${b.h}</p>`, h2: () => `<h2>${b.h}</h2>`, h3: () => `<h3>${b.h}</h3>`,
   quote: () => `<blockquote>${b.h}<footer>${b.by}</footer></blockquote>`, ol: () => `<ol>${b.items.map(i => `<li>${i}</li>`).join('')}</ol>`,
   refs: () => `<ul class="refs">${b.items.map(i => `<li>${i}</li>`).join('')}</ul>`,
   table: () => `<div class="scroll" tabindex="0"><table><caption>${b.cap}</caption><thead><tr>${b.head.map(h => `<th>${h}</th>`).join('')}</tr></thead><tbody>${b.rows.map(r => `<tr>${r.map(c => `<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`
@@ -382,7 +383,7 @@ function read(id) {
   reader.innerHTML = `<div class="top"><span>${p.kind}${p.week ? ', ' + p.week : ''}</span><button type="button" data-close>Back to the portfolio</button></div>
     <div class="hero"><p class="k">${p.kind}</p><h1 id="readerTitle">${p.title}</h1><p class="s">${p.sub}</p>${pic ? `<figure><img src="${IMG + pic.file}" alt="${esc(pic.title)}"><figcaption>${esc(pic.title)}. ${esc(pic.by)}.</figcaption></figure>` : ''}</div>
     <div class="text">${p.how ? `<p class="how">${p.how}</p>` : ''}${p.body.map(block).join('')}</div>
-    <div class="end"><a class="btn solid" href="#on-p-${p.id}">See it on the board</a><a class="btn" href="#paper-${next.id}">Next: ${next.title}</a></div>`;
+    <div class="end">${N['p-' + p.id] ? `<a class="btn solid" href="#on-p-${p.id}">See it on the board</a>` : ''}${next !== p ? `<a class="btn" href="#paper-${next.id}">Next: ${next.title}</a>` : '<button type="button" class="btn" data-close>Back to the portfolio</button>'}</div>`;
   if (reader.hidden) cameFrom = document.activeElement; reader.hidden = false; reader.scrollTop = 0; document.body.classList.add('lock'); $('[data-close]', reader).focus({ preventScroll: true });
 }
 function closeReader(back = true) { if (reader.hidden) return; reader.hidden = true; document.body.classList.remove('lock'); if (back) { nav('replaceState', location.pathname + location.search); cameFrom?.focus?.({ preventScroll: true }); } }
@@ -424,10 +425,6 @@ q.addEventListener('input', search); q.addEventListener('keydown', e => { if (e.
 $('#hits').addEventListener('click', e => pick(found[e.target.closest('button')?.dataset.i]));
 $('#findBtn').addEventListener('click', openFind);
 addEventListener('keydown', e => { if ((e.key === '/' || (e.key === 'k' && (e.metaKey || e.ctrlKey))) && !/INPUT|TEXTAREA|SELECT/.test(e.target.tagName) && !find.open && reader.hidden) { e.preventDefault(); openFind(); } });
-
-/* ---------- draft notes ---------- */
-const nb = $('#notesBtn'); nb.hidden = !D.draftNotes;
-nb.addEventListener('click', () => { const on = document.body.classList.toggle('notes'); nb.textContent = on ? 'Hide draft notes' : 'Show draft notes'; measure(); });
 
 /* ---------- add to the board ---------- */
 const addDlg = $('#add');
