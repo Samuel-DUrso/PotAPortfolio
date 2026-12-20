@@ -42,9 +42,7 @@ $('#sources').innerHTML = `<h2>Where everything came from</h2>
   <p>Bibliographies for each paper, the sources behind the board, and a credit for every picture.</p>
   <h3>Bibliographies</h3>${PAPERS.map(p => `<details><summary>${p.title} (${refs(p).length})</summary><ul class="refs">${refs(p).map(r => `<li>${r}</li>`).join('')}</ul></details>`).join('')}
   <details><summary>The board (${Object.keys(D.sources).length})</summary><ul class="refs">${Object.values(D.sources).map(([t, u]) => `<li><a href="${esc(u)}">${esc(t)}</a></li>`).join('')}</ul></details>
-  <h3>Image credits</h3><ul class="credits">${D.images.map(i => `<li><img loading="lazy" src="${IMG + i.file}" alt=""><b>${esc(i.title)}</b>${esc(i.by)}. ${esc(i.license)}. <a href="${esc(i.link)}">Wikimedia Commons</a></li>`).join('')}</ul>
-  <h3>Build on it</h3>
-  <p>The board is meant to grow. “Add to this” on the board lets you try a new person or event and gives you the line to share. Every entry needs a source.</p><p><a class="btn" href="#board">Back to the board</a></p>`;
+  <h3>Image credits</h3><ul class="credits">${D.images.map(i => `<li><img loading="lazy" src="${IMG + i.file}" alt=""><b>${esc(i.title)}</b>${esc(i.by)}. ${esc(i.license)}. <a href="${esc(i.link)}">Wikimedia Commons</a></li>`).join('')}</ul>`;
 
 /* ---------- the story ---------- */
 const landing = f => D.wall.find(w => w[0] === f)?.[1];
