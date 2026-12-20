@@ -5,8 +5,7 @@
 // ─────────────────────────────────────────────────────────────────────────────
 window.PORTFOLIO = {
 
-title: "Who Painted This Portrait?",
-arabic: "من رسم هذه الصورة؟",
+title: "A Portrait of Politics and Propaganda and Artists Painting the Picture",
 subtitle: "A course portfolio for Portrait of the Arabs, HIST 2281, Fall 2026",
 
 // The second half of the reflection: your visual choices. Write each paragraph as its own string.

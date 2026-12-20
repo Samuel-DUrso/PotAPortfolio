@@ -24,9 +24,9 @@ add(mine);
 
 /* ---------- cover, reflection, papers, sources ---------- */
 const cover = D.scenes.find(s => s.id === 's-1911');
-$('#cover').innerHTML = `<div class="words"><h1>${esc(D.title)}</h1><p class="ar" lang="ar">${esc(D.arabic)}</p><p class="sub">${esc(D.subtitle)}</p>
+$('#cover').innerHTML = `<div class="words"><h1>${esc(D.title)}</h1><p class="sub">${esc(D.subtitle)}</p>
   <div class="acts"><a class="btn" href="#reflection">Start reading</a><a class="btn" href="#board">Go to the board</a></div></div>
-  <figure><div class="print"><img src="${IMG + cover.image}" alt="${esc(cover.alt)}"></div><figcaption class="plate"><b>Who made this picture?</b>${esc(image(cover.image).title)}. ${esc(cover.made)}</figcaption></figure>`;
+  <figure><div class="print"><img src="${IMG + cover.image}" alt="${esc(cover.alt)}"></div><figcaption class="plate">${esc(image(cover.image).title)}. ${esc(cover.made)}</figcaption></figure>`;
 
 let body = window.REFLECTION.map(p => `<p>${esc(p)}</p>`).join('');
 for (const q of ['You have to actively seek repressed voices and question representations that seem obvious.', 'the people being portrayed are not the ones doing the portraying', 'my “Portrait of the Arabs” was painted neither by an Arab nor by me'])
@@ -46,14 +46,14 @@ $('#sources').innerHTML = `<h2>Where everything came from</h2>
 
 /* ---------- the story ---------- */
 const landing = f => D.wall.find(w => w[0] === f)?.[1];
-const plate = (s, t = 'Who made this picture?') => `<figcaption class="plate"><b>${t}</b>${esc(s)}</figcaption>`;
+const plate = s => `<figcaption class="plate">${esc(s)}</figcaption>`;
 const fig = s => `<figure><div class="frame"><img src="${IMG + s.image}" alt="${esc(s.alt)}" loading="lazy"></div>${plate(s.made)}</figure>`;
 $('#story').innerHTML = D.scenes.map((s, i) => {
   const on = s.image ? landing(s.image) : 'six-stories', ps = (s.papers || [s.paper]).filter(Boolean);
   const acts = `<div class="acts">${ps.map(p => `<a class="btn" href="#paper-${p}">Read “${paper(p).title}”</a>`).join('')}${on && s.year !== 'Now' ? `<a class="btn" href="#on-${on}">See it on the board</a>` : ''}</div>`;
   const head = `<p class="yr">${esc(s.year)}</p>${s.name ? `<h3 class="${s.name.length > 22 ? 'long' : Math.max(...s.name.split(/[ -]/).map(w => w.length)) > 11 ? 'word' : ''}">${esc(s.name)}</h3>` : '<h3 class="long">No name at all</h3>'}${s.by ? `<p class="by">${esc(s.by)}</p>` : '<p class="by"></p>'}`;
   if (s.full) return `<section class="scene full f-${s.field}" id="${s.id}"><img src="${IMG + s.image}" alt="${esc(s.alt)}"><div class="say">${head}<div class="right">${s.text ? `<p class="txt">${esc(s.text)}</p>` : ''}${plate(s.made)}<br>${acts}</div></div></section>`;
-  const pic = !s.image ? `<figure><div class="empty" role="img" aria-label="An empty picture frame"></div>${plate(s.empty, 'Who is missing from this picture?')}</figure>`
+  const pic = !s.image ? `<figure><div class="empty" role="img" aria-label="An empty picture frame"></div>${plate(s.empty)}</figure>`
     : s.second ? `<div class="pair">${fig(s)}${fig(s.second)}</div>` : fig(s);
   return `<section class="scene f-${s.field} ${s.wide || s.second ? 'wide' : ''} ${i % 2 ? 'flip' : ''}" id="${s.id}"><div class="say">${head}${s.text ? `<p class="txt">${esc(s.text)}</p>` : ''}${s.from ? `<p class="plate">${esc(s.from)}</p><br>` : ''}${acts}</div>${pic}</section>`;
 }).join('');

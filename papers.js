@@ -55,7 +55,7 @@ window.PAPERS = [
    {
     "t": "refs",
     "items": [
-     "Geography Now. <em>YouTube</em> video on the Arab League countries.",
+     "Geography Now. “The difference between Arab Countries (Geography Now!).” <em>YouTube</em> video. <a href=\"https://www.youtube.com/watch?v=j7MiI9pZaxk\">https://www.youtube.com/watch?v=j7MiI9pZaxk</a>.",
      "Hitti, Philip K. Chapter on the Bedouin."
     ]
    }
