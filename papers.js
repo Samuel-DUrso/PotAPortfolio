@@ -64,11 +64,58 @@ window.PAPERS = [
  {
   "id": "reaction-2",
   "kind": "Reaction paper",
-  "week": "",
-  "title": "",
-  "sub": "",
+  "week": "Week 2",
+  "title": "Stereotypes",
+  "sub": "Zogby, Kumar and <em>Aladdin</em>",
   "how": "",
-  "body": []
+  "body": [
+   {
+    "t": "p",
+    "h": "Before this class, when I heard the word “Arab,” I thought of a group of friends from my high school, and usually also of terrorism. 9/11 obviously comes to mind."
+   },
+   {
+    "t": "p",
+    "h": "Of Zogby’s five myths, the one I believed was the Angry Arab (Zogby 2010). It subconsciously worked its way into my mind with all of the 9/11 coverage and the terrorism they showed on the news. I think I got it from the media."
+   },
+   {
+    "t": "p",
+    "h": "Zogby writes, “The truth is that Arabs, like most people, live in a complex world with multiple pulls on their self-determination” (Zogby 2010, 74)."
+   },
+   {
+    "t": "p",
+    "h": "Kumar writes that “Islamophobia is about politics and not religion” (Kumar 2012, 193). That’s true. One reason is that it divides us, which makes us easier to manipulate."
+   },
+   {
+    "t": "p",
+    "h": "When I think of movies, I think of <em>Aladdin</em>. I associate it with something faraway, majestic and magical. It’s alluring, and some of the characters almost seemed erotic."
+   },
+   {
+    "t": "p",
+    "h": "When I read a headline about the Middle East now, I will look for who is posting it and read into the article."
+   },
+   {
+    "t": "h2",
+    "h": "Questions for discussion"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Do you think these stereotypes provide entertainment value and are a cheap way to get customers riled up, or is there a deeper political reasoning?",
+     "Are the groups producing these movies pushing different things based on the companies behind them, or is it a general thing? Which companies are they, and who is behind them?"
+    ]
+   },
+   {
+    "t": "h2",
+    "h": "Works cited"
+   },
+   {
+    "t": "refs",
+    "items": [
+     "Kumar, Deepa. 2012. <em>Islamophobia and the Politics of Empire</em>. Chicago: Haymarket Books.",
+     "Zogby, James. 2010. <em>Arab Voices: What They Are Saying to Us, and Why It Matters</em>. New York: Palgrave Macmillan."
+    ]
+   }
+  ]
  },
  {
   "id": "reaction-3",
