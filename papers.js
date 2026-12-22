@@ -173,6 +173,14 @@ window.PAPERS = [
   "body": [
    {
     "t": "h2",
+    "h": "Abstract"
+   },
+   {
+    "t": "p",
+    "h": "The Israel Defense Forces (IDF) officially frames its origin as a purely defensive necessity created to protect Israel’s citizens. This paper examines the history of the pre-state Zionist militias alongside modern news coverage to understand how representation, power, and inequality operate across borders. First, it traces the ideological and military line from the earliest underground watchmen of 1906–1920 and Ze’ev (Vladimir) Jabotinsky’s 1923 essay “The Iron Wall” through the pre-state militias—the Haganah, Irgun, and Lehi—and their formal transformation into the IDF in May 1948. Second, it draws on a rhetorical analysis of 18 headlines across the <em>Wall Street Journal</em>, <em>Al Jazeera English</em>, and <em>Al Jazeera Arabic</em> from October 17 to 23, 2026. Discrepancies between English and Arabic reporting, passive constructions that hide the attacker, and headlines that fail to mention the word “Palestinian” even once all contribute to a narrow, distorted picture of the region. Together, history and media show that the same dynamics of force, colonial power, and invisibility that built the state still shape how Palestinians and Arabs are portrayed today."
+   },
+   {
+    "t": "h2",
     "h": "1. Introduction"
    },
    {
@@ -209,7 +217,7 @@ window.PAPERS = [
    },
    {
     "t": "p",
-    "h": "Because British Mandate authorities restricted Jewish arms possession, the Haganah immediately began building underground weapons networks and bringing in more advanced weapons from abroad (Middle East Eye 2024, 7:17), including firearms, machine guns, and explosives. To supply itself, the Haganah relied on a mix of <strong>secret smuggling routes from Europe</strong> (especially through sympathetic networks and dealers in countries like Poland and later Czechoslovakia), <strong>clandestine local workshops</strong> (known as <em>ta’as</em>) hidden under kibbutzim and urban basements that manufactured ammunition and grenades, and <strong>unofficial procurement connections</strong> with sympathetic Jewish veterans and suppliers in Britain and the United States—while occasionally even buying weapons directly from corrupt British soldiers or Arab intermediaries on the black market. By the time the 1930s arrived, the New Yishuv already possessed the blueprint, ideology, and supply lines of a standing army."
+    "h": "Because British Mandate authorities restricted Jewish arms possession, the Haganah immediately began building underground weapons networks and bringing in more advanced weapons from abroad (Middle East Eye 2024, 7:17), including firearms, machine guns, and explosives. To supply itself, the Haganah relied on a mix of <strong>secret smuggling routes from Europe</strong> (especially through sympathetic networks and dealers in countries like Poland and later Czechoslovakia), <strong>clandestine local workshops</strong> (known as <em>ta’as</em>) hidden under kibbutzim and urban basements that manufactured ammunition and grenades, and <strong>unofficial procurement connections</strong> with sympathetic Jewish veterans and suppliers in Britain and the United States (for a 1948 example, see Willis 2022)—while occasionally even buying weapons directly from corrupt British soldiers or Arab intermediaries on the black market. By the time the 1930s arrived, the New Yishuv already possessed the blueprint, ideology, and supply lines of a standing army."
    },
    {
     "t": "h2",
@@ -229,7 +237,7 @@ window.PAPERS = [
    },
    {
     "t": "p",
-    "h": "As the movement shifted from theory to armed action in the 1930s and 1940s, Jabotinsky’s doctrine of force took center stage. Three main pre-state militias shaped this era: the mainstream <strong>Haganah</strong>, the Revisionist <strong>Irgun</strong> (National Military Organization), and the more extreme <strong>Lehi</strong> (often called the Stern Gang). As Richard Willis (n.d.) notes in his overview of the Hebrew insurgency in Palestine, the militias’ long armed campaign helped end British rule while deepening the civil war between Jews and Arabs."
+    "h": "As the movement shifted from theory to armed action in the 1930s and 1940s, Jabotinsky’s doctrine of force took center stage. Three main pre-state militias shaped this era: the mainstream <strong>Haganah</strong>, the Revisionist <strong>Irgun</strong> (National Military Organization), and the more extreme <strong>Lehi</strong> (often called the Stern Gang). As Richard Willis (2022) argues, the militias’ armed campaign helped push the British out of Palestine but also opened the way to civil war between Jews and Arabs."
    },
    {
     "t": "p",
@@ -237,15 +245,15 @@ window.PAPERS = [
    },
    {
     "t": "p",
-    "h": "In the 1940s, the Irgun (under Menachem Begin) and Lehi (founded by Avraham Stern) turned their attacks toward British rule as well, including Lehi’s 1944 assassination of Lord Moyne in Cairo and the Irgun’s July 22, 1946 bombing of the King David Hotel in Jerusalem, which killed 91 people. As Bruce Hoffman (2020, 594) demonstrates, the King David Hotel bombing remains a central case study in “the efficacy and morality of terrorism” as a tool of political change. Commentary tracing the roots of pre-1948 violence similarly points to this era of underground Zionist militant activity as a turning point in the conflict (Bentley 2026). The most devastating attack against Arab civilians came on April 9, 1948, when Irgun and Lehi fighters attacked the village of Deir Yassin, killing more than a hundred villagers—many of them women, children, and the elderly (Middle East Eye 2024, 24:41). Reports of the massacre spread fear across Palestine and accelerated the mass displacement that Palestinians call the Nakba."
+    "h": "In the 1940s, the Irgun (under Menachem Begin) and Lehi (founded by Avraham Stern) turned their attacks toward British rule as well, including Lehi’s 1944 assassination of Lord Moyne in Cairo and the Irgun’s July 22, 1946 bombing of the King David Hotel in Jerusalem, which killed 91 people (Willis 2022). As Bruce Hoffman (2020, 594) demonstrates, the King David Hotel bombing remains a central case study in “the efficacy and morality of terrorism” as a tool of political change. Commentary tracing the roots of pre-1948 violence similarly points to this era of underground Zionist militant activity as a turning point in the conflict (Bentley 2026). The most devastating attack against Arab civilians came on April 9, 1948, when Irgun and Lehi fighters attacked the village of Deir Yassin, killing more than a hundred villagers—many of them women, children, and the elderly (Willis 2022; Middle East Eye 2024, 24:41). Reports of the massacre spread fear across Palestine and accelerated the mass displacement that Palestinians call the Nakba."
    },
    {
     "t": "p",
-    "h": "When Israel declared independence in May 1948, Prime Minister David Ben-Gurion immediately moved to consolidate these competing militias into a single state army under civilian control. On May 26, 1948, the provisional government formally established the <strong>Israel Defense Forces (IDF)</strong> by decree, building its command structure, personnel, and institutional backbone directly out of the <strong>Haganah</strong> and its elite strike force, the Palmach (Middle East Eye 2024, 27:09–27:16). Under his policy of statism (<em>mamlachtiut</em>), Ben-Gurion demanded that all rival armed factions disband and merge into the national military."
+    "h": "When Israel declared independence in May 1948, Prime Minister David Ben-Gurion immediately moved to consolidate these competing militias into a single state army under civilian control. On May 26, 1948, the provisional government formally established the <strong>Israel Defense Forces (IDF)</strong> by decree, building its command structure, personnel, and institutional backbone directly out of the <strong>Haganah</strong> and its elite strike force, the Palmach (Willis 2022; Middle East Eye 2024, 27:09–27:16). Under his policy of statism (<em>mamlachtiut</em>), Ben-Gurion demanded that all rival armed factions disband and merge into the national military."
    },
    {
     "t": "p",
-    "h": "Integrating the Revisionist militias was violent and contested. In June 1948, the Irgun agreed to dissolve and absorb its fighters into the IDF, but attempted to bring in its own weapons independently aboard the <em>Altalena</em>. Viewing an armed rival faction as a threat to state sovereignty, Ben-Gurion ordered the newly formed IDF to open fire on the ship off the coast of Tel Aviv, decisively ending the Irgun’s autonomy and forcing its members into the national ranks. Lehi continued operating separately in Jerusalem until September 1948, when its gunmen assassinated UN mediator Count Folke Bernadotte. The government then formally outlawed Lehi, arrested its leaders, and absorbed its surviving fighters into the IDF (Middle East Eye 2024, 27:31–28:53). Thus, while the IDF claims purely defensive origins, its actual birth was a merger of the British-trained Haganah with two underground militias that had carried out bombings, assassinations, and village massacres."
+    "h": "Integrating the Revisionist militias was violent and contested. In June 1948, the Irgun agreed to dissolve and absorb its fighters into the IDF, but attempted to bring in its own weapons independently aboard the <em>Altalena</em>. Viewing an armed rival faction as a threat to state sovereignty, Ben-Gurion ordered the newly formed IDF to open fire on the ship off the coast of Tel Aviv, breaking the Irgun’s power as a separate force. Both the Irgun and Lehi still acted independently in Jerusalem until September 1948, when Lehi gunmen assassinated UN mediator Count Folke Bernadotte and the Irgun officially disbanded (Willis 2022). The government then formally outlawed Lehi, arrested its leaders, and absorbed its surviving fighters into the IDF (Middle East Eye 2024, 27:31–28:53). Thus, while the IDF claims purely defensive origins, its actual birth was a merger of the British-trained Haganah with two underground militias that had carried out bombings, assassinations, and village massacres."
    },
    {
     "t": "p",
@@ -303,7 +311,7 @@ window.PAPERS = [
      "Satti, Mohamed A. 2020. “Al Jazeera Arabic and Al Jazeera English Websites: Agenda-Setting as a Means to Comparatively Analyze Online News Stories.” <em>Communication &amp; Society</em> 33 (1): 1–13. <a href=\"https://doi.org/10.15581/003.33.36535\">https://doi.org/10.15581/003.33.36535</a>.",
      "Shaheen, Jack G. 2003. “Reel Bad Arabs: How Hollywood Vilifies a People.” <em>Annals of the American Academy of Political and Social Science</em> 588 (1): 171–193. <a href=\"https://doi.org/10.1177/0002716203588001011\">https://doi.org/10.1177/0002716203588001011</a>.",
      "Shlaim, Avi. 1996. “The Fighting Family.” <em>London Review of Books</em> 18 (9), May 9, 1996. <a href=\"https://www.lrb.co.uk/the-paper/v18/n09/avi-shlaim/the-fighting-family\">https://www.lrb.co.uk/the-paper/v18/n09/avi-shlaim/the-fighting-family</a>.",
-     "Willis, Richard. n.d. “The Hebrew Insurgency in Palestine.” <em>History Today</em>. <a href=\"https://www.historytoday.com/author/richard-willis\">https://www.historytoday.com/author/richard-willis</a>.",
+     "Willis, Richard. 2022. “The Battle for Palestine.” <em>History Today</em> 72 (6), June 2022. <a href=\"https://www.historytoday.com/archive/feature/battle-palestine\">https://www.historytoday.com/archive/feature/battle-palestine</a>.",
      "Zogby, James. 2010. <em>Arab Voices: What They Are Saying to Us, and Why It Matters</em>. New York: Palgrave Macmillan."
     ]
    },

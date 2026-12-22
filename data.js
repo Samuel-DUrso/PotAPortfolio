@@ -9,7 +9,7 @@ title: "A Portrait of Politics and Propaganda and Artists Painting the Picture",
 subtitle: "A course portfolio for Portrait of the Arabs, HIST 2281, Fall 2026",
 
 // The second half of the reflection: your visual choices. Write each paragraph as its own string.
-visualChoices: [],
+visualChoices: ["I picked the pictures in this portfolio because they are more representative of different people and sides that we are not always shown, whether that means showing more genuinely who the people are, or showing people who were hidden for political reasons."],
 
 // The picture at the top of each paper.
 paperPictures: {"professor": "olive-harvest-1930.jpg", "reaction-2": "umm-al-fahm-1949.jpg", "reaction-3": "olive-planting-2010.jpg", "mini-paper": "falastin-front-page-1932.jpg", "research-paper": "jabotinsky-1926.jpg"},
