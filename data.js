@@ -12,7 +12,7 @@ subtitle: "A course portfolio for Portrait of the Arabs, HIST 2281, Fall 2026",
 visualChoices: [],
 
 // The picture at the top of each paper.
-paperPictures: {"professor": "olive-harvest-1930.jpg", "reaction-2": "umm-al-fahm-1949.jpg", "reaction-3": "iraqi-jews-1951.jpg", "mini-paper": "falastin-front-page-1932.jpg", "research-paper": "jabotinsky-1926.jpg"},
+paperPictures: {"professor": "olive-harvest-1930.jpg", "reaction-2": "umm-al-fahm-1949.jpg", "reaction-3": "olive-planting-2010.jpg", "mini-paper": "falastin-front-page-1932.jpg", "research-paper": "jabotinsky-1926.jpg"},
 
 sides: {
   tellers: {"name":"Writers and picture makers","short":"Writers","color":"#d98600"},

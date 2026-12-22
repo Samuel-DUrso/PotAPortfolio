@@ -120,11 +120,42 @@ window.PAPERS = [
  {
   "id": "reaction-3",
   "kind": "Reaction paper",
-  "week": "",
-  "title": "",
-  "sub": "",
+  "week": "Week 2",
+  "title": "Convenient Villains",
+  "sub": "Shaheen, Zogby and Kumar",
   "how": "",
-  "body": []
+  "body": [
+   {
+    "t": "p",
+    "h": "For over a century, American popular culture has shaped how audiences view the Arab world, but most often the picture shown represents the people of the Arab world in ways that distort reality rather than reflect it. In his article “Cruel and Unusual” and the documentary <em>Reel Bad Arabs</em>, Shaheen exposes an abundant, deeply ingrained pattern of dehumanization in American media. Drawing on hundreds of films and television programs, including the most popular children’s movies, Shaheen argues that Hollywood has systematically reduced Arabs to a narrow set of racist and overgeneralized stereotypes. These lead people to make assumptions based on harmful exaggerations and affect their judgments in real life (Jhally 2006). I strongly agree with Shaheen’s assessment because, looking back, my background knowledge of Arab culture and literature started with shows or movies like <em>Aladdin</em>, something that seems so innocent and fun at first but, upon closer inspection, reveals that certain views are being pushed even to the vast, young and impressionable audiences that enjoy Disney. These portrayals rarely show Arab characters as ordinary people with everyday lives, families, or positive contributions to society and instead categorize them to define them."
+   },
+   {
+    "t": "p",
+    "h": "The thesis of <em>Reel Bad Arabs</em> is that Hollywood not only mirrors existing prejudices but actively manufactures and reinforces them. By repeatedly casting Arabs as “the other” or as natural enemies of Western civilization, films condition audiences to view an entire population with suspicion and fear. As Shaheen notes, even seemingly harmless family films like Disney’s <em>Aladdin</em> reinforce these tropes by giving heroic protagonists lighter skin and American accents while giving villains darker skin and heavy accents. This matters profoundly because repetition shapes public perception. When generations of viewers grow up seeing Arabs primarily as threats or villains, it fosters social exclusion, harassment of Arab American students, and a lack of empathy that can make aggressive foreign policies easier for the public to accept."
+   },
+   {
+    "t": "p",
+    "h": "These media stereotypes directly overlap with what James Zogby calls the “super myths” about the Arab world (Zogby 2010). One of Zogby’s central points is that Americans tend to flatten a vast, diverse region into a single, unchanging identity: a flat desert world defined by fictional unity or “the angry Arab.” American media constantly reinforces this by treating many countries that differ culturally and geographically—Morocco, Egypt, Lebanon, Saudi Arabia, and others—as having the same interchangeable desert backdrops filled with the same angry, fanatical populations. Statistically and historically, the majority of Arab Americans are actually Christian, yet television and film overwhelmingly collapse Arab identity into a single, threatening image of Islam, which obviously does not represent the actual people we interact with."
+   },
+   {
+    "t": "p",
+    "h": "Deepa Kumar’s analysis of myths about the Arab-Muslim world deepens this critique by connecting these stereotypes to politics and empire. By portraying Islam as a monolithic, inherently violent religion rather than a diverse global faith, media and political rhetoric frame Muslim societies as fundamentally incompatible with Western values (Kumar 2012). Together, Shaheen, Zogby, and Kumar show that stereotypes are never just harmless entertainment. They actively flatten human complexity into convenient villains, with much deeper intentions, shaping both how we treat our neighbors at home and how we justify political actions abroad."
+   },
+   {
+    "t": "h2",
+    "h": "Works cited"
+   },
+   {
+    "t": "refs",
+    "items": [
+     "<em>Aladdin</em>. 1992. Directed by Ron Clements and John Musker. Walt Disney Pictures.",
+     "Jhally, Sut, dir. 2006. <em>Reel Bad Arabs: How Hollywood Vilifies a People</em>. Northampton, MA: Media Education Foundation. <a href=\"https://www.mediaed.org/transcripts/Reel-Bad-Arabs-Transcript.pdf\">Transcript</a>.",
+     "Kumar, Deepa. 2012. <em>Islamophobia and the Politics of Empire</em>. Chicago: Haymarket Books.",
+     "Shaheen, Jack G. “Cruel and Unusual Arab Stereotypes.” Course reading, HIST 2281.",
+     "Zogby, James. 2010. <em>Arab Voices: What They Are Saying to Us, and Why It Matters</em>. New York: Palgrave Macmillan."
+    ]
+   }
+  ]
  },
  {
   "id": "mini-paper",
