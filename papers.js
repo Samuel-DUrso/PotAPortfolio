@@ -158,10 +158,210 @@ window.PAPERS = [
   "id": "mini-paper",
   "kind": "Mini-paper",
   "week": "",
-  "title": "",
-  "sub": "",
+  "title": "Cross-Reference Across Borders",
+  "sub": "How Rhetorical Choices Reveal Stereotyping and Representation Discrepancies in the <em>Wall Street Journal</em>, Al Jazeera English, and Al Jazeera Arabic",
   "how": "",
-  "body": []
+  "body": [
+   {
+    "t": "h2",
+    "h": "Introduction"
+   },
+   {
+    "t": "p",
+    "h": "A headline’s job is to catch the attention of a viewer and describe an event in as few words as possible. Each one only has so much room for detail, so every headline relies on rhetorical choices to spark a reaction and influence how the reader may feel. Who gets named, where the event happens, which descriptors are used, and which details come first all shape how a reader encounters a story. Writers make these choices based on what they think the audience values, what they think the reader should take away, and often what pleases the outlet they write for. This paper does a small analysis of headlines from different outlets to answer one research question: How do the <em>Wall Street Journal</em>, Al Jazeera English, and Al Jazeera Arabic use these choices to represent Arabs and the Middle East in headlines about six events from October 17 to 23, 2026?"
+   },
+   {
+    "t": "p",
+    "h": "Jack Shaheen found that stereotypes of Arabs were prominent in film and other media, including recurring Hollywood portrayals of Arabs as violent fanatics or figures defined by wealth (Shaheen 2003, 172). James Zogby challenges the myths that Arabs are all alike or share a single anger toward the West (Zogby 2010). In this sample, violence and prominent political figures often provide the first view of the region, while Palestinian communities are less visible in the headlines. That combination reinforces a narrow image of Arab life, even when the reported violence is real. Some headlines also challenge the familiar stereotypes by naming Israeli settlers as attackers or showing a Jordanian response to an attack. Looking at who made each of these choices points to a different editorial agenda for each outlet."
+   },
+   {
+    "t": "p",
+    "h": "The issue may not be clear without comparing multiple sources, but routine rhetorical choices in headlines can keep narrow stereotypes alive. When conflict and foreign officials dominate English headlines, they become the first view of the region, and the ordinary Arab and Palestinian communities affected disappear into the background. We should be concerned with these blind spots because headlines often shape a person’s view of an issue or region even if they do not read the article. This can influence voters and views on foreign policy, diplomacy, and humanitarian aid. Answering this question helps readers evaluate their preferred outlets more critically and shows journalists where small wording choices can affect meaning. Representing Arabs as diverse people living ordinary lives rather than figures in conflict may not get as many views, but it is a more honest approach."
+   },
+   {
+    "t": "h2",
+    "h": "Method"
+   },
+   {
+    "t": "p",
+    "h": "The comparison uses a small sample of 18 headlines: one from each of the three outlets for each of six events. Table 1 lists all of them, and the numbers in the table are used throughout the paper. The Arabic headlines are given in machine translation; the original wording is available at the links in the source list."
+   },
+   {
+    "t": "table",
+    "cap": "Table 1. The 18 headlines, by event",
+    "head": [
+     "Event",
+     "Wall Street Journal",
+     "Al Jazeera English",
+     "Al Jazeera Arabic (translated)"
+    ],
+    "rows": [
+     [
+      "Shooting near Hebron",
+      "1. “Netanyahu Calls for West Bank Lockdown After Deadly Attack” (Oct. 23)",
+      "2. “Israel preparing full lockdown of occupied West Bank after Hebron gunfight” (Oct. 23)",
+      "3. “The perpetrators, Netanyahu, the factions and the elections: 5 questions about the West Bank operation and its repercussions” (Oct. 23)"
+     ],
+     [
+      "Church attack in Jordan",
+      "4. “Gunmen Kill Seven in Church Attack in Jordan” (Oct. 23)",
+      "5. “At least seven killed after gunmen open fire at church in Jordan” (Oct. 23)",
+      "6. “Jordan declares mourning: 7 killed in attack on church in Karak, and the king warns the perpetrators” (Oct. 23)"
+     ],
+     [
+      "Attack on diplomats in the West Bank",
+      "7. “Masked Israeli Settlers Attack European Diplomats in West Bank” (Oct. 17)",
+      "8. “Israeli settlers attack European diplomats during West Bank olive harvest” (Oct. 17)",
+      "9. “Settlers attack a foreign diplomatic delegation in Ramallah; Israeli claims deny it” (Oct. 17)"
+     ],
+     [
+      "Brad Lander’s detention",
+      "10. “Congressional Candidate Brad Lander Says Israeli Military Detained Him in West Bank” (Oct. 21)",
+      "11. “US congressional candidate Brad Lander detained in West Bank” (Oct. 21)",
+      "12. “During the olive harvest, the occupation detains 90 people, among them Democratic candidate Brad Lander” (Oct. 21)"
+     ],
+     [
+      "Attacks in Saudi Arabia",
+      "13. “One Person Killed and 8 Injured in Airport Attack in Saudi Arabia” (Oct. 21)",
+      "14. “Attack on Saudi Arabia’s King Fahd airport kills two people” (Oct. 22)",
+      "15. “4 killed and others wounded in attacks targeting the Shaybah field and Dammam airport in Saudi Arabia” (Oct. 21)"
+     ],
+     [
+      "Investment conference postponed",
+      "16. “Saudi Arabia Postpones ‘Davos in the Desert’ Event Slated for Next Week” (Oct. 19)",
+      "17. “Saudi Arabia cancels 2026 ‘Davos in the Desert’ amid Houthi attacks” (Oct. 20)",
+      "18. “Saudi Arabia postpones Future Investment Initiative conference to 2027” (Oct. 19)"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "h": "For each event, I first describe what the three headlines have in common, then compare the angle each outlet takes, and then ask what those angles suggest about its editorial agenda. I look at the subjects chosen, the actors named, active or passive voice, and the places or results mentioned. I also note whether a headline names people as Palestinian, Arab, or Muslim, and I do not guess anyone’s religion or nationality from a name. I count a headline as violent only if it specifically mentions an attack, a gunfight, gunfire, or a killing. When I use an article’s subheading or text, I say so, to keep it separate from the headline."
+   },
+   {
+    "t": "p",
+    "h": "The selection favors events covered by all three outlets, so it cannot measure how often violence appears in their full coverage. A preliminary look at the <em>Journal</em>’s “Middle East” section suggested a disproportionate amount of violence in its top headlines compared with other sections, but that evidence is not presented here. Web headlines may also change after publication; the Arabic article on Hebron says it was last updated on November 7."
+   },
+   {
+    "t": "h2",
+    "h": "Review of the Samples"
+   },
+   {
+    "t": "p",
+    "h": "<strong>Hebron (headlines 1–3).</strong><sup>1</sup> All three outlets cover a shooting near Hebron, in the occupied West Bank, and what Israel would do next. The <em>Journal</em> puts Netanyahu first and describes the cause as a “deadly attack.” Its subheading identifies Palestinian attackers and two Israeli soldiers who were killed, but its headline leaves the attackers unnamed. Al Jazeera English names Hebron and describes a gunfight in the occupied West Bank. Al Jazeera Arabic takes a completely different angle, asking five questions about the operation, Netanyahu, the factions, and the elections. Neither Al Jazeera headline says that anyone died, although the Arabic article’s caption and text report the soldiers’ deaths. The <em>Journal</em> therefore tells the story through an Israeli leader’s response, Al Jazeera English through the place and the occupation, and Al Jazeera Arabic through Israeli policy and elections. Zogby’s “Angry Arab” myth describes a supposed shared hostility toward the West (Zogby 2010). These headlines report a particular attack and its political aftermath. They do not establish that Palestinians or Arabs as a group share that hostility."
+   },
+   {
+    "t": "p",
+    "h": "<strong>Jordan (headlines 4–6).</strong><sup>2</sup> All three outlets report that gunmen killed seven people at a church in Jordan. The two English headlines foreground the gunmen and the number killed. The Arabic headline also gives the death toll, but it begins with Jordan’s mourning, names the city of Karak, and ends with the king’s warning to the perpetrators. The English headlines center the violence, while the Arabic headline centers the country’s response to it. None of the three gives the gunmen’s religion. Leaving it out is an interesting choice, because it does not target any group but still allows for assumptions. If the perpetrators had been identified as Muslim, I wonder if that would have been included in all three. This matters for Zogby’s “Lens of Islam” myth, in which religion is treated as the explanation for people’s views (Zogby 2010). The church itself also reminds us that people and institutions in an Arab country cannot be assumed to be Muslim."
+   },
+   {
+    "t": "p",
+    "h": "<strong>Diplomats in the West Bank (headlines 7–9).</strong><sup>3</sup> All three headlines identify settlers as the attackers and diplomats as the targets. The <em>Journal</em> specifies that the settlers were Israeli and the diplomats European. Al Jazeera English adds the olive harvest. The Arabic headline names the city of Ramallah and refers to Israeli claims denying the attack. This is an important counterexample to the violent Arab figure Shaheen describes in film, because here the attackers are Israeli settlers. At the same time, all three headlines give the diplomats the central place, so readers see less of the Palestinian community involved in the harvest. The Arabic article does discuss Palestinians and other attacks during the harvest, so leaving them out of the headline does not mean the article omits them. Even so, all three outlets treat foreign officials as the news, and culture and community are overpowered by foreign leadership in scale of importance."
+   },
+   {
+    "t": "p",
+    "h": "<strong>Brad Lander (headlines 10–12).</strong><sup>4</sup> All three outlets report that Brad Lander, an American congressional candidate, was detained in the West Bank. The Israeli military held him along with many others during a group olive harvest. Official Israeli reports claim that the harvest was a security risk near an Israeli community and was not set up properly, and Israel’s Foreign Ministry accused Lander of seeking confrontation. The <em>Journal</em> names Lander first and attributes the account to him. Al Jazeera English also leads with him but uses a passive construction that leaves out who detained him. Informed readers may fill that in, but the headline does not place the direct blame that seems necessary to hold everyone accountable, and it could downplay the role of the Israeli military. The Arabic headline opens with the olive harvest, refers to 90 people detained, and names Lander among them. Its term for the detaining authority, translated here as “the occupation,” frames the actor through the occupation of the West Bank. In the English headlines, Lander seems to be the reason they are reporting; in the Arabic one, he seems to have just happened to be there. The Arabic headline still does not identify the larger group as Palestinian. Together with the diplomats story, this shows how Palestinian life can appear mainly as the setting for events involving more prominently named outsiders."
+   },
+   {
+    "t": "p",
+    "h": "<strong>Saudi attacks (headlines 13–15).</strong><sup>5</sup> All three outlets report deadly attacks in Saudi Arabia. The <em>Journal</em> headline gives the number killed and injured but names only Saudi Arabia as the location. Al Jazeera English names King Fahd airport and reports two deaths. The Arabic headline names Dammam and the Shaybah oil field and gives a combined death toll, while its article separates the incidents and updates the airport toll. The difference in scope makes this a less exact match than the others, so the totals should not be read as a disagreement about a single event. The two Al Jazeera headlines are more specific about place, which suggests they expect readers who know the region. Still, all three present Saudi Arabia through attacks and casualties, and none gives a basis for identifying the victims’ or attackers’ religion."
+   },
+   {
+    "t": "p",
+    "h": "<strong>Investment conference (headlines 16–18).</strong><sup>6</sup> All three outlets report that Saudi Arabia called off this year’s Future Investment Initiative. Both English headlines use the nickname “Davos in the Desert,” while the Arabic headline uses the conference’s official name. The Al Jazeera English headline says the event was canceled amid Houthi attacks, but its article describes a postponement. The nickname may recall an image of Gulf wealth and desert settings, while the official name points to a specific conference. Its use alone cannot show that a writer intended to stereotype Saudi Arabia. The event itself also shows economic activity beyond the attack headlines."
+   },
+   {
+    "t": "h2",
+    "h": "Discussion"
+   },
+   {
+    "t": "p",
+    "h": "First, violence is the most common thread. Two-thirds of the headlines, 12 of 18, explicitly mention an attack, gunfire, or killing (1, 2, 4–9, 13–15, and 17). Even the Al Jazeera English conference headline connects an economic event to Houthi attacks. Shaheen describes how repeated violent characters can become a familiar image of Arabs in film (Shaheen 2003). These headlines do not all present the same kind of character, and several name Israeli settlers as the perpetrators. Still, repeated exposure to this range of images could make violence seem like the defining feature of Arab life, much as images from film may do. Zogby’s “Angry Arab” myth helps explain the risk, because these stories actually involve different actors, victims, and political circumstances (Zogby 2010). The concern is how a repeated focus on conflict can leave little room for other images of everyday life."
+   },
+   {
+    "t": "p",
+    "h": "Second, prominent figures are more visible than local Palestinian communities, even though those communities should be considered main subjects. None of the 18 headlines uses the word “Palestinian” or “Palestinians.” The <em>Journal</em> leads with Netanyahu in the Hebron story and with Lander in the detention story. The Arabic Lander headline gives more space to the larger group and the harvest but leaves the group unnamed. This could be for privacy, security, or a lack of information, and one should not assume. Zogby’s challenge to the idea that Arabs are all the same invites a closer look at the different roles people occupy in the region (Zogby 2010). The <em>Journal</em>’s subheadings name Palestinian attackers in one story and farmers in another, while the Al Jazeera English article on the diplomats specifies that Palestinian olive harvesters were attacked. These roles get lost when readers see mainly conflict or prominent outsiders."
+   },
+   {
+    "t": "p",
+    "h": "Third, the nickname “Davos in the Desert” raises a question about wealth and about naming an event after a meeting outside the Arab world. Shaheen describes Hollywood portrayals that associate Arabs with wealth and power, like the flamboyant sheikh (Shaheen 2003). The nickname may undermine the event, since it is not actually “Davos,” and specifying that it is in the desert makes it seem like some faraway land. Although the outlets may not have created the name, using it still carries the same weight. One familiar label cannot establish that either outlet routinely depicts Saudis as wealthy desert figures, but a wider sample of business coverage would help show whether similar language recurs."
+   },
+   {
+    "t": "p",
+    "h": "Some examples also challenge a stereotyped reading. All three headlines about the diplomats identify settlers as the attackers, but only Al Jazeera’s coverage uses the term “pogrom,” which is not commonly seen in other places. That blunter coverage of Israeli violence pushes even further against the stereotype of the violent Arab described by Shaheen (2003). The Arabic headline about Jordan presents public mourning and the king’s response, while the church makes the region’s religious diversity visible."
+   },
+   {
+    "t": "p",
+    "h": "Taken together, these angles suggest a different editorial agenda for each outlet. The <em>Journal</em> tells regional events through leaders, Americans, and security: Netanyahu, Lander, and casualty counts come first. Al Jazeera English is more willing to name places and the occupation, but it shares some of the <em>Journal</em>’s habits, such as leading with Lander and using the “Davos” nickname. Al Jazeera Arabic puts the region’s own people and governments first: Jordan’s mourning, the 90 people detained, and the conference’s official name. Earlier research supports the split between the two Al Jazeera editions. Satti examined 2,400 online stories and found that the two sites displayed the same story less than eight percent of the time, reflecting different priorities for distinct audiences (Satti 2020, 1). A seven-week comparative study by Hamad AlSamrin shows that the Arabic and English sites reflect distinct political or ideological orientations (AlSamrin 2017, iv). Leading with “the occupation” in Arabic or with an American candidate in English may therefore reflect broader editorial orientations, not just translation habits. These differences concern emphasis and cannot prove what any one editor intended or how readers interpreted the wording."
+   },
+   {
+    "t": "h2",
+    "h": "Conclusion"
+   },
+   {
+    "t": "p",
+    "h": "Across these six comparisons, violence and prominent figures often provide the first view of the region, while Palestinian communities come second. Read through Zogby (2010) and Shaheen (2003), these choices show how news can echo narrow images of Arabs even when it describes real events. The Jordanian response to the church attack (headline 6) and the identification of settlers as attackers (headlines 7–9) also show why it would be misleading to call every violent headline an example of the “Angry Arab” myth. Meanwhile, the “Davos in the Desert” nickname (headlines 16–17) leaves me interested in who prefers this name and who does not. Do the organizers take pride in the comparison, or are they upset to be labeled the “knockoff” version? This was a very small sample, so nothing here is determined to be true for the whole of any one outlet, but I examined many articles on the way to choosing these, and the themes seem apparent."
+   },
+   {
+    "t": "p",
+    "h": "These findings imply that no single outlet provides a complete picture on its own, and that each one relates to its own readers’ biases. A possible consequence of relying on headlines alone is a skewed view of the region: violence without context, outsiders without local communities, and wealth without ordinary economic activity. That view can subtly influence public attitudes toward foreign policy, war, and aid, and dehumanize the people being targeted. Naming local places, identifying who acts and who is affected, and reporting on everyday Arab and Palestinian life helps counter these dated stereotypes rather than quietly reinforcing them. Given another opportunity, a larger study could record when headlines are published, how the people involved are categorized, and which other stereotypes remain prominent in our society and media."
+   },
+   {
+    "t": "h2",
+    "h": "Notes"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Headlines 1–3: <em>Wall Street Journal</em>, “Netanyahu Calls for West Bank Lockdown After Deadly Attack,” October 23; Al Jazeera English, “Israel preparing full lockdown of occupied West Bank after Hebron gunfight,” October 23; Al Jazeera Arabic, “The perpetrators, Netanyahu, the factions and the elections: 5 questions about the West Bank operation and its repercussions” (translated), October 23, 2026.",
+     "Headlines 4–6: <em>Wall Street Journal</em>, “Gunmen Kill Seven in Church Attack in Jordan,” October 23; Al Jazeera English, “At least seven killed after gunmen open fire at church in Jordan,” October 23; Al Jazeera Arabic, “Jordan declares mourning: 7 killed in attack on church in Karak, and the king warns the perpetrators” (translated), October 23, 2026.",
+     "Headlines 7–9: <em>Wall Street Journal</em>, “Masked Israeli Settlers Attack European Diplomats in West Bank,” October 17; Al Jazeera English, “Israeli settlers attack European diplomats during West Bank olive harvest,” October 17; Al Jazeera Arabic, “Settlers attack a foreign diplomatic delegation in Ramallah; Israeli claims deny it” (translated), October 17, 2026.",
+     "Headlines 10–12: <em>Wall Street Journal</em>, “Congressional Candidate Brad Lander Says Israeli Military Detained Him in West Bank,” October 21; Al Jazeera English, “US congressional candidate Brad Lander detained in West Bank,” October 21; Al Jazeera Arabic, “During the olive harvest, the occupation detains 90 people, among them Democratic candidate Brad Lander” (translated), October 21, 2026.",
+     "Headlines 13–15: <em>Wall Street Journal</em>, “One Person Killed and 8 Injured in Airport Attack in Saudi Arabia,” October 21; Al Jazeera English, “Attack on Saudi Arabia’s King Fahd airport kills two people,” October 22; Al Jazeera Arabic, “4 killed and others wounded in attacks targeting the Shaybah field and Dammam airport in Saudi Arabia” (translated), October 21, 2026.",
+     "Headlines 16–18: <em>Wall Street Journal</em>, “Saudi Arabia Postpones ‘Davos in the Desert’ Event Slated for Next Week,” October 19; Al Jazeera English, “Saudi Arabia cancels 2026 ‘Davos in the Desert’ amid Houthi attacks,” October 20; Al Jazeera Arabic, “Saudi Arabia postpones Future Investment Initiative conference to 2027” (translated), October 19, 2026."
+    ]
+   },
+   {
+    "t": "h2",
+    "h": "References"
+   },
+   {
+    "t": "refs",
+    "items": [
+     "AlSamrin, Hamad. 2017. “A Comparison of News Coverage on the Arabic and English Versions of the Al Jazeera Websites.” Master’s thesis, Drexel University. <a href=\"https://doi.org/10.17918/etd-7757\">https://doi.org/10.17918/etd-7757</a>.",
+     "Satti, Mohamed A. 2020. “Al Jazeera Arabic and Al Jazeera English Websites: Agenda-Setting as a Means to Comparatively Analyze Online News Stories.” <em>Communication &amp; Society</em> 33 (1): 1–13. <a href=\"https://doi.org/10.15581/003.33.36535\">https://doi.org/10.15581/003.33.36535</a>.",
+     "Shaheen, Jack G. 2003. “Reel Bad Arabs: How Hollywood Vilifies a People.” <em>Annals of the American Academy of Political and Social Science</em> 588 (1): 171–193. <a href=\"https://doi.org/10.1177/0002716203588001011\">https://doi.org/10.1177/0002716203588001011</a>.",
+     "Zogby, James. 2010. <em>Arab Voices: What They Are Saying to Us, and Why It Matters</em>. New York: Palgrave Macmillan."
+    ]
+   },
+   {
+    "t": "h2",
+    "h": "Sources for the Headlines"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "David S. Cloud and Feliz Solomon. 2026. “Netanyahu Calls for West Bank Lockdown After Deadly Attack.” <em>Wall Street Journal</em>, October 23. <a href=\"https://www.wsj.com/world/middle-east/netanyahu-calls-for-west-bank-lockdown-after-deadly-attack-98d5e3e3\">https://www.wsj.com/world/middle-east/netanyahu-calls-for-west-bank-lockdown-after-deadly-attack-98d5e3e3</a>.",
+     "Al Jazeera Staff and AP. 2026. “Israel preparing full lockdown of occupied West Bank after Hebron gunfight.” Al Jazeera English, October 23. <a href=\"https://www.aljazeera.com/news/2026/10/23/israel-arrests-36-palestinians-in-the-west-bank-attacks-on-farmers-ramp-up\">https://www.aljazeera.com/news/2026/10/23/israel-arrests-36-palestinians-in-the-west-bank-attacks-on-farmers-ramp-up</a>.",
+     "Al Jazeera Arabic. 2026. “The perpetrators, Netanyahu, the factions and the elections: 5 questions about the West Bank operation and its repercussions.” [Machine translated from Arabic.] Al Jazeera Arabic, October 23. <a href=\"https://www.aljazeera.net/news/2026/10/23/%D8%B9%D8%A7%D8%AC%D9%84-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D8%A8%D9%84%D8%A7%D8%BA-%D8%A3%D9%88%D9%84%D9%8A-%D8%B9%D9%86\">Arabic original</a>.",
+     "Jon Gambrell. 2026. “Gunmen Kill Seven in Church Attack in Jordan.” <em>Wall Street Journal</em>, October 23. <a href=\"https://www.wsj.com/world/middle-east/gunmen-kill-seven-in-church-attack-in-jordan-c4ff80b6\">https://www.wsj.com/world/middle-east/gunmen-kill-seven-in-church-attack-in-jordan-c4ff80b6</a>.",
+     "Reuters. 2026. “At least seven killed after gunmen open fire at church in Jordan.” Al Jazeera English, October 23. <a href=\"https://www.aljazeera.com/news/2026/10/23/at-least-seven-killed-after-gunmen-open-fire-at-church-in-jordan\">https://www.aljazeera.com/news/2026/10/23/at-least-seven-killed-after-gunmen-open-fire-at-church-in-jordan</a>.",
+     "Al Jazeera Arabic. 2026. “Jordan declares mourning: 7 killed in attack on church in Karak, and the king warns the perpetrators.” [Machine translated from Arabic.] Al Jazeera Arabic, October 23. <a href=\"https://www.aljazeera.net/news/2026/10/23/%D8%B9%D8%A7%D8%AC%D9%84-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86%D9%8A-%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D9%86%D8%A7%D8%B1\">Arabic original</a>.",
+     "Feliz Solomon. 2026. “Masked Israeli Settlers Attack European Diplomats in West Bank.” <em>Wall Street Journal</em>, October 17. <a href=\"https://www.wsj.com/world/middle-east/masked-israeli-settlers-attack-european-diplomats-in-west-bank-f60dedd1\">https://www.wsj.com/world/middle-east/masked-israeli-settlers-attack-european-diplomats-in-west-bank-f60dedd1</a>.",
+     "Al Jazeera Staff, AFP and AP. 2026. “Israeli settlers attack European diplomats during West Bank olive harvest.” Al Jazeera English, October 17. <a href=\"https://www.aljazeera.com/news/2026/10/17/several-palestinians-injured-detained-in-ongoing-west-bank-pogrom\">https://www.aljazeera.com/news/2026/10/17/several-palestinians-injured-detained-in-ongoing-west-bank-pogrom</a>.",
+     "Al Jazeera Arabic. 2026. “Settlers attack a foreign diplomatic delegation in Ramallah; Israeli claims deny it.” [Machine translated from Arabic.] Al Jazeera Arabic, October 17. <a href=\"https://www.aljazeera.net/news/2026/10/17/%D8%B9%D8%A7%D8%AC%D9%84-%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A8%D9%84%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%B7%D9%8A%D8%A8%D8%A9-%D9%81%D9%8A-%D8%B1%D8%A7%D9%85-%D8%A7%D9%84%D9%84%D9%87\">Arabic original</a>.",
+     "Joseph De Avila. 2026. “Congressional Candidate Brad Lander Says Israeli Military Detained Him in West Bank.” <em>Wall Street Journal</em>, October 21. <a href=\"https://www.wsj.com/politics/congressional-candidate-brad-lander-says-israeli-military-detained-him-in-west-bank-92a24ce8\">https://www.wsj.com/politics/congressional-candidate-brad-lander-says-israeli-military-detained-him-in-west-bank-92a24ce8</a>.",
+     "Tamara Khandaker, Andrew Hirschfeld and Reuters. 2026. “US congressional candidate Brad Lander detained in West Bank.” Al Jazeera English, October 21. <a href=\"https://www.aljazeera.com/news/2026/10/21/us-congressional-candidate-brad-lander-freed-after-west-bank-detention\">https://www.aljazeera.com/news/2026/10/21/us-congressional-candidate-brad-lander-freed-after-west-bank-detention</a>.",
+     "Al Jazeera Arabic. 2026. “During the olive harvest, the occupation detains 90 people, among them Democratic candidate Brad Lander.” [Machine translated from Arabic.] Al Jazeera Arabic, October 21. <a href=\"https://www.aljazeera.net/news/2026/10/21/%D8%A3%D8%AB%D9%86%D8%A7%D8%A1-%D9%82%D8%B7%D9%81-%D8%A7%D9%84%D8%B2%D9%8A%D8%AA%D9%88%D9%86-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%8A%D8%AD%D8%AA%D8%AC%D8%B2-90\">Arabic original</a>.",
+     "James T. Areddy and Abeer Ayyoub. 2026. “One Person Killed and 8 Injured in Airport Attack in Saudi Arabia.” <em>Wall Street Journal</em>, October 21. <a href=\"https://www.wsj.com/world/middle-east/one-person-killed-and-8-injured-in-airport-attack-in-saudi-arabia-4c84d5d4\">https://www.wsj.com/world/middle-east/one-person-killed-and-8-injured-in-airport-attack-in-saudi-arabia-4c84d5d4</a>.",
+     "Reuters. 2026. “Attack on Saudi Arabia’s King Fahd airport kills two people.” Al Jazeera English, October 22. <a href=\"https://www.aljazeera.com/news/2026/10/22/one-killed-eight-injured-in-attack-on-saudi-arabias-king-fahd-airport-2\">https://www.aljazeera.com/news/2026/10/22/one-killed-eight-injured-in-attack-on-saudi-arabias-king-fahd-airport-2</a>.",
+     "Al Jazeera Arabic. 2026. “4 killed and others wounded in attacks targeting the Shaybah field and Dammam airport in Saudi Arabia.” [Machine translated from Arabic.] Al Jazeera Arabic, October 21. <a href=\"https://www.aljazeera.net/news/2026/10/21/%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%B9%D8%AA%D8%B1%D8%B6-%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D9%81%D8%AA-%D8%AD%D9%82%D9%84\">Arabic original</a>.",
+     "Stephen Kalin, Georgi Kantchev and Saleh al-Batati. 2026. “Saudi Arabia Postpones ‘Davos in the Desert’ Event Slated for Next Week.” <em>Wall Street Journal</em>, October 19. <a href=\"https://www.wsj.com/world/middle-east/saudi-arabia-decides-against-holding-in-person-investor-conference-d9f5e66b\">https://www.wsj.com/world/middle-east/saudi-arabia-decides-against-holding-in-person-investor-conference-d9f5e66b</a>.",
+     "AFP and Reuters. 2026. “Saudi Arabia cancels 2026 ‘Davos in the Desert’ amid Houthi attacks.” Al Jazeera English, October 20. <a href=\"https://www.aljazeera.com/news/2026/10/20/saudi-arabia-cancels-2026-davos-in-the-desert-amid-houthi-attacks\">https://www.aljazeera.com/news/2026/10/20/saudi-arabia-cancels-2026-davos-in-the-desert-amid-houthi-attacks</a>.",
+     "Al Jazeera Arabic. 2026. “Saudi Arabia postpones Future Investment Initiative conference to 2027.” [Machine translated from Arabic.] Al Jazeera Arabic, October 19. <a href=\"https://www.aljazeera.net/ebusiness/2026/10/19/%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%A4%D8%AC%D9%84-%D9%85%D8%A4%D8%AA%D9%85%D8%B1-%D9%85%D8%A8%D8%A7%D8%AF%D8%B1%D8%A9-%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84\">Arabic original</a>."
+    ]
+   }
+  ]
  },
  {
   "id": "research-paper",
@@ -274,7 +474,7 @@ window.PAPERS = [
    {
     "t": "ol",
     "items": [
-     "<strong>Discrepancies across outlets and languages.</strong> Most of the headlines (13 of 18) described violence, yet each edition framed the actors differently. In the Hebron story, the <em>Wall Street Journal</em> led with Netanyahu and framed the event as a “deadly attack,” while <em>Al Jazeera English</em> named Hebron and described a “full lockdown of occupied West Bank after Hebron gunfight.” <em>Al Jazeera Arabic</em> took an entirely different angle, asking five analytical questions about the operation, factions, and Israeli elections. In the Brad Lander story, the <em>Journal</em> attributed the detention to Lander’s claim, <em>Al Jazeera English</em> used a passive construction (“detained in West Bank”) that removed the Israeli military as the actor, and <em>Al Jazeera Arabic</em> explicitly named “the occupation” as the detaining force while noting that 90 people were detained during the olive harvest. As earlier research by Satti (2020, 1) and AlSamrin (2017, iv) confirms, Arabic and English editions of <em>Al Jazeera</em> do not simply translate one another—they reflect distinct editorial priorities and political orientations tailored to different audiences.",
+     "<strong>Discrepancies across outlets and languages.</strong> Two-thirds of the headlines (12 of 18) explicitly mentioned an attack, gunfire, or killing, yet each edition framed the actors differently. In the Hebron story, the <em>Wall Street Journal</em> led with Netanyahu and framed the event as a “deadly attack,” while <em>Al Jazeera English</em> named Hebron and described a “full lockdown of occupied West Bank after Hebron gunfight.” <em>Al Jazeera Arabic</em> took an entirely different angle, asking five analytical questions about the operation, factions, and Israeli elections. In the Brad Lander story, the <em>Journal</em> attributed the detention to Lander’s claim, <em>Al Jazeera English</em> used a passive construction (“detained in West Bank”) that removed the Israeli military as the actor, and <em>Al Jazeera Arabic</em> explicitly named “the occupation” as the detaining force while noting that 90 people were detained during the olive harvest. As earlier research by Satti (2020, 1) and AlSamrin (2017, iv) confirms, Arabic and English editions of <em>Al Jazeera</em> do not simply translate one another—they reflect distinct editorial priorities and political orientations tailored to different audiences.",
      "<strong>Erasure of Palestinians as a people.</strong> Most striking of all, <strong>none of the 18 headlines used the word “Palestinian” or “Palestinians.”</strong> Foreign officials and Israeli leaders dominated the English headlines. In the attack on diplomats near Ramallah, all three outlets centered the European diplomats rather than the Palestinian olive-harvest community affected by settler violence. In the Lander detention, both English editions centered an American candidate while relegating the other 89 detained people to the background. Even when events directly impacted Palestinian farmers and villages, Palestinians appeared mostly as the unspoken setting for stories about outsiders.",
      "<strong>Reinforcing old stereotypes through routine language.</strong> Jack Shaheen (2003, 172) documented how Hollywood repeatedly reduces Arabs to violent fanatics or figures of exotic wealth. James Zogby (2010) similarly challenges the “Angry Arab” myth and the “Lens of Islam” myth—the assumptions that Arabs share a single hostility toward the West or that religion explains everything in the region. Even in news about real events, repeating violence without context and nicknames like “Davos in the Desert” (used by both English outlets for Saudi Arabia’s Future Investment Initiative, whereas the Arabic edition used the official name) subtly keep those older tropes alive. Naming the land “Judea and Samaria” instead of the West Bank, or leaving the detaining authority out of a passive headline, works as a form of framing that shields state power and obscures the people living under it."
     ]
@@ -322,7 +522,7 @@ window.PAPERS = [
    {
     "t": "refs",
     "items": [
-     "Cloud, David S., and Feliz Solomon. 2026. “Netanyahu Calls for West Bank Lockdown After Deadly Attack.” <em>Wall Street Journal</em>, October 23, 2026. <a href=\"https://www.thecairoreview.com/book-reviews/arab-voices/\">Link</a>.",
+     "Cloud, David S., and Feliz Solomon. 2026. “Netanyahu Calls for West Bank Lockdown After Deadly Attack.” <em>Wall Street Journal</em>, October 23, 2026. <a href=\"https://www.wsj.com/world/middle-east/netanyahu-calls-for-west-bank-lockdown-after-deadly-attack-98d5e3e3\">Link</a>.",
      "<em>Al Jazeera English</em>. 2026. “Israel preparing full lockdown of occupied West Bank after Hebron gunfight.” October 23, 2026. <a href=\"https://www.aljazeera.com/news/2026/10/23/israel-arrests-36-palestinians-in-the-west-bank-attacks-on-farmers-ramp-up\">Link</a>.",
      "<em>Al Jazeera Arabic</em>. 2026. “The perpetrators, Netanyahu, the factions and the elections: 5 questions about the West Bank operation and its repercussions” (translated). October 23, 2026. <a href=\"https://www.aljazeera.net/news/2026/10/23/%D8%B9%D8%A7%D8%AC%D9%84-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D8%A8%D9%84%D8%A7%D8%BA-%D8%A3%D9%88%D9%84%D9%8A-%D8%B9%D9%86\">Link</a>.",
      "De Avila, Joseph. 2026. “Congressional Candidate Brad Lander Says Israeli Military Detained Him in West Bank.” <em>Wall Street Journal</em>, October 21, 2026. <a href=\"https://www.wsj.com/politics/congressional-candidate-brad-lander-says-israeli-military-detained-him-in-west-bank-92a24ce8\">Link</a>.",
