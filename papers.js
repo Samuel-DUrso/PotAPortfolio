@@ -167,9 +167,164 @@ window.PAPERS = [
   "id": "research-paper",
   "kind": "Research paper",
   "week": "",
-  "title": "",
-  "sub": "",
+  "title": "Tactics to Prejustify Injustice and Redefine History",
+  "sub": "The IDF, from its militias to today’s headlines",
   "how": "",
-  "body": []
+  "body": [
+   {
+    "t": "h2",
+    "h": "1. Introduction"
+   },
+   {
+    "t": "p",
+    "h": "How an army is remembered depends heavily on who gets to write the first draft of its history—and who gets to write the headlines about it today. The Israel Defense Forces (IDF) officially frames its origin as a purely defensive necessity created to protect Israel’s citizens. Yet when we look closely at both its historical roots and how modern media covers its actions, a very different picture emerges. This paper examines the history of the pre-state Zionist militias alongside modern news coverage to understand how representation, power, and inequality operate across borders."
+   },
+   {
+    "t": "p",
+    "h": "Although the IDF claims to have roots in protecting Israel’s citizens, the modern-day IDF appears to be rooted in violence and terrorism, is usually considered the attacker, and benefits from mass media coverage that works as subversive propaganda. This is demonstrated through media reporting discrepancies seen between outlets and languages, the erasure of Palestinians as a people through the refusal to recognize their presence, and the execution of colonial deals that forcibly took power using strong-arm tactics."
+   },
+   {
+    "t": "p",
+    "h": "To support this argument, this paper brings together two sets of evidence. First, it traces the ideological and military line from the earliest underground watchmen of 1906–1920 and Ze’ev (Vladimir) Jabotinsky’s 1923 essay “The Iron Wall” through the pre-state militias—the Haganah, Irgun, and Lehi—and their formal transformation into the IDF in May 1948, continuing into the political lineage of Herut and the Likud. Second, it draws on a rhetorical analysis of 18 headlines across the <em>Wall Street Journal</em>, <em>Al Jazeera English</em>, and <em>Al Jazeera Arabic</em> from October 17 to 23, 2026, evaluated through the frameworks of Jack Shaheen (2003) and James Zogby (2010). Together, history and media show that the same dynamics of force, colonial power, and invisibility that built the state still shape how Palestinians and Arabs are portrayed today."
+   },
+   {
+    "t": "h2",
+    "h": "2. Before the Iron Wall: Bar-Giora, Hashomer, and the Birth of the Haganah (1906–1920)"
+   },
+   {
+    "t": "p",
+    "h": "Long before the Irgun and Lehi emerged in the 1930s and 1940s, the shift toward an organized Jewish underground army began during the Second Aliyah (1904–1914). Early Zionist settlements in Palestine had traditionally relied on hired Arab watchmen to guard their land. Between 1906 and 1909, a small circle of young socialist-Zionist immigrants pushed to replace those hired guards with exclusively Jewish fighters. In 1907, they founded a secret underground group called <strong>Bar-Giora</strong> (named after a Jewish rebel leader against Rome). Among the figures rising in this movement was <strong>David Gruen</strong>, who would later adopt the Hebrew name <strong>David Ben-Gurion</strong> and become the architect of Israel’s national military (Middle East Eye 2024, 3:24–4:16)."
+   },
+   {
+    "t": "p",
+    "h": "In 1909, Bar-Giora expanded into a more formal, public watchmen’s organization called <strong>Hashomer</strong> (“The Watchman”), which operated from 1909 to 1920. While officially tasked with guarding Jewish settlements, Hashomer often functioned as a vigilante force that carried out retaliatory raids against Palestinian villages. Culturally, the group is a revealing case study in identity and appropriation. Inspired by both the feared <strong>Ukrainian Cossacks</strong> they had seen in Eastern Europe and the <strong>Palestinian Bedouin</strong> around them, Hashomer fighters rode horseback, carried rifles, and dressed in Bedouin <strong>keffiyehs</strong> (headdresses) to blend in locally and project an image of rugged power (Middle East Eye 2024, 4:23–4:52). Over time, however, that dynamic flipped: once the movement grew stronger and wanted to distance itself from the local Arab population, it increasingly framed the Bedouin and the Palestinian peasantry as backward or “old” rather than a model to imitate."
+   },
+   {
+    "t": "p",
+    "h": "This transformation was tied directly to the ideology of the <strong>New Yishuv</strong> (the growing, modern Zionist community in Palestine) and Max Nordau’s concept of <strong>“Muscular Judaism.”</strong> Determined to reject antisemitic European tropes that depicted Jews as weak, scholarly, and passive, these early fighters actively worked to rebrand Jewish men as physically strong, self-reliant, and ready to defend—and claim—the land by force (Middle East Eye 2024, 4:52–5:24)."
+   },
+   {
+    "t": "p",
+    "h": "By the period between 1917 and 1920, the demographics on the ground were shifting rapidly. Before the British took over Palestine at the end of World War I, the Jewish population stood at roughly <strong>60,000 people—around 7%</strong> of the total population. Following Britain’s <strong>Balfour Declaration</strong> in 1917, up to <strong>100,000 new Jewish immigrants</strong> arrived in the decade after the war (Middle East Eye 2024, 5:32–6:13). As tensions and clashes escalated in 1920, Zionist leaders realized that a small group like Hashomer was no longer enough. That year, they dissolved Hashomer’s independent structure and founded the <strong>Haganah</strong> (“The Defense”). Unlike the small, elite Hashomer, the Haganah had enlisted the majority of the New Yishuv by the 1930s and became the institutional foundation of the future state (Middle East Eye 2024, 7:00–7:33)."
+   },
+   {
+    "t": "p",
+    "h": "Because British Mandate authorities restricted Jewish arms possession, the Haganah immediately began building underground weapons networks and bringing in more advanced weapons from abroad (Middle East Eye 2024, 7:17), including firearms, machine guns, and explosives. To supply itself, the Haganah relied on a mix of <strong>secret smuggling routes from Europe</strong> (especially through sympathetic networks and dealers in countries like Poland and later Czechoslovakia), <strong>clandestine local workshops</strong> (known as <em>ta’as</em>) hidden under kibbutzim and urban basements that manufactured ammunition and grenades, and <strong>unofficial procurement connections</strong> with sympathetic Jewish veterans and suppliers in Britain and the United States—while occasionally even buying weapons directly from corrupt British soldiers or Arab intermediaries on the black market. By the time the 1930s arrived, the New Yishuv already possessed the blueprint, ideology, and supply lines of a standing army."
+   },
+   {
+    "t": "h2",
+    "h": "3. Colonial Deals and the Iron Wall Foundation"
+   },
+   {
+    "t": "p",
+    "h": "The foundation of the IDF cannot be separated from the colonial agreements that opened Palestine to political Zionism in the first place. Long before 1948, European powers made deals that decided the fate of Arab land without consulting the people living on it. The secret 1916 Sykes-Picot Agreement carved up the Ottoman Empire’s Arab provinces between Britain and France, while the public 1917 Balfour Declaration promised support for “the establishment in Palestine of a national home for the Jewish people”—treating the indigenous Arab majority merely as “existing non-Jewish communities” (Balfour 1917). In both documents, Palestinians were not recognized as a nation with political rights, only as a demographic detail to be managed by colonial strong-arm tactics."
+   },
+   {
+    "t": "p",
+    "h": "Revisionist Zionism articulated this reality more bluntly than mainstream leaders did. In November 1923, Ze’ev Jabotinsky published “The Iron Wall,” arguing openly that Zionist settlement was a form of colonization that the native population would naturally resist. Unlike Theodor Herzl (1896, 96), who brushed aside Palestine’s inhabitants as part of “Asia” and “barbarism,” Jabotinsky acknowledged that the Arabs were “a living people” (Jabotinsky 1923). However, recognizing Arab nationhood did not lead him to compromise; instead, it became his justification for overwhelming force. He concluded that “Zionist colonisation must either stop, or else proceed regardless of the native population” (Jabotinsky 1923)—meaning behind an “iron wall” of military power that Palestinians could not breach. While Jabotinsky also included a secondary promise of equal individual rights for Arab citizens once a Jewish majority was secured, that promise was strictly conditional. The wall always came first, and the people who built it decided when and if negotiation would ever begin."
+   },
+   {
+    "t": "h2",
+    "h": "4. From Underground Militias to the IDF, 1931–1948"
+   },
+   {
+    "t": "p",
+    "h": "As the movement shifted from theory to armed action in the 1930s and 1940s, Jabotinsky’s doctrine of force took center stage. Three main pre-state militias shaped this era: the mainstream <strong>Haganah</strong>, the Revisionist <strong>Irgun</strong> (National Military Organization), and the more extreme <strong>Lehi</strong> (often called the Stern Gang). As Richard Willis (n.d.) notes in his overview of the Hebrew insurgency in Palestine, the militias’ long armed campaign helped end British rule while deepening the civil war between Jews and Arabs."
+   },
+   {
+    "t": "p",
+    "h": "During the Arab Revolt of 1936–1939, the Irgun broke from the Haganah’s official posture of defensive “restraint” (<em>havlagah</em>) (Middle East Eye 2024, 8:46–10:37) and launched retaliatory bombings in Arab markets and public spaces in Haifa and Jerusalem. Yet the line between the right-wing militias and the mainstream Haganah was never completely clean. As Matthew Hughes (2015, 590–91, 595) shows in his study of the joint British-Jewish Special Night Squads in Galilee, mainstream Jewish fighters—including future IDF leaders Moshe Dayan and Yigal Allon—were trained by British officers in counterinsurgency tactics that targeted civilian villages, normalizing a “dirty war” inside the military culture. Preston Jordan Lim (2018, 91) likewise argues that the squads, led by Orde Wingate, played a key role in defeating the revolt."
+   },
+   {
+    "t": "p",
+    "h": "In the 1940s, the Irgun (under Menachem Begin) and Lehi (founded by Avraham Stern) turned their attacks toward British rule as well, including Lehi’s 1944 assassination of Lord Moyne in Cairo and the Irgun’s July 22, 1946 bombing of the King David Hotel in Jerusalem, which killed 91 people. As Bruce Hoffman (2020, 594) demonstrates, the King David Hotel bombing remains a central case study in “the efficacy and morality of terrorism” as a tool of political change. Commentary tracing the roots of pre-1948 violence similarly points to this era of underground Zionist militant activity as a turning point in the conflict (Bentley 2026). The most devastating attack against Arab civilians came on April 9, 1948, when Irgun and Lehi fighters attacked the village of Deir Yassin, killing more than a hundred villagers—many of them women, children, and the elderly (Middle East Eye 2024, 24:41). Reports of the massacre spread fear across Palestine and accelerated the mass displacement that Palestinians call the Nakba."
+   },
+   {
+    "t": "p",
+    "h": "When Israel declared independence in May 1948, Prime Minister David Ben-Gurion immediately moved to consolidate these competing militias into a single state army under civilian control. On May 26, 1948, the provisional government formally established the <strong>Israel Defense Forces (IDF)</strong> by decree, building its command structure, personnel, and institutional backbone directly out of the <strong>Haganah</strong> and its elite strike force, the Palmach (Middle East Eye 2024, 27:09–27:16). Under his policy of statism (<em>mamlachtiut</em>), Ben-Gurion demanded that all rival armed factions disband and merge into the national military."
+   },
+   {
+    "t": "p",
+    "h": "Integrating the Revisionist militias was violent and contested. In June 1948, the Irgun agreed to dissolve and absorb its fighters into the IDF, but attempted to bring in its own weapons independently aboard the <em>Altalena</em>. Viewing an armed rival faction as a threat to state sovereignty, Ben-Gurion ordered the newly formed IDF to open fire on the ship off the coast of Tel Aviv, decisively ending the Irgun’s autonomy and forcing its members into the national ranks. Lehi continued operating separately in Jerusalem until September 1948, when its gunmen assassinated UN mediator Count Folke Bernadotte. The government then formally outlawed Lehi, arrested its leaders, and absorbed its surviving fighters into the IDF (Middle East Eye 2024, 27:31–28:53). Thus, while the IDF claims purely defensive origins, its actual birth was a merger of the British-trained Haganah with two underground militias that had carried out bombings, assassinations, and village massacres."
+   },
+   {
+    "t": "p",
+    "h": "After 1948, the leaders of those disbanded militias—Menachem Begin of the Irgun and Yitzhak Shamir of Lehi—entered Israeli politics through Herut and later the Likud. In opposition, Herut occasionally championed individual civic equality for Arab citizens inside Israel (Mark 2022, 668), echoing the weaker half of Jabotinsky’s essay. In power after 1977, however, the Likud expanded Jewish settlements in the occupied West Bank and Gaza—calling the West Bank “Judea and Samaria” to erase its Arab presence—and launched the 1982 invasion of Lebanon. A Likud-led unity government also oversaw the “iron fist” response to the 1987 Intifada, carried out under Yitzhak Rabin, its Labor defense minister. As historian Avi Shlaim (1996) explores in his writing on the political legacy of Revisionist Zionism, by the time Benjamin Netanyahu (whose father had been Jabotinsky’s secretary) took leadership of the Likud in 1993, the military logic of the Iron Wall had completely eclipsed any promise of negotiation."
+   },
+   {
+    "t": "h2",
+    "h": "5. Media Discrepancies and Erasure in Modern Headlines"
+   },
+   {
+    "t": "p",
+    "h": "The same patterns of power, naming, and erasure that shaped the IDF’s history appear clearly in contemporary news coverage. A headline only has so much room for detail, so writers rely on rhetorical choices—who gets named, which actor is put in active or passive voice, and what gets left out—to shape how readers understand an event. When state narratives and Western outlets routinely minimize military responsibility while spotlighting foreign figures, mass media functions as a form of subversive propaganda that obscures the attacker and prejustifies ongoing force. To examine how these choices operate across borders, this section compares 18 matched headlines from the <em>Wall Street Journal</em>, <em>Al Jazeera English</em>, and <em>Al Jazeera Arabic</em> covering six events from October 17 to 23, 2026: a shooting near Hebron, an attack on a church in Jordan, an attack on diplomats in the West Bank, the detention of U.S. congressional candidate Brad Lander, attacks in Saudi Arabia, and the postponement of an investment conference. The English versions of the Arabic headlines are machine translations."
+   },
+   {
+    "t": "p",
+    "h": "Three major patterns stood out:"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "<strong>Discrepancies across outlets and languages.</strong> Most of the headlines (13 of 18) described violence, yet each edition framed the actors differently. In the Hebron story, the <em>Wall Street Journal</em> led with Netanyahu and framed the event as a “deadly attack,” while <em>Al Jazeera English</em> named Hebron and described a “full lockdown of occupied West Bank after Hebron gunfight.” <em>Al Jazeera Arabic</em> took an entirely different angle, asking five analytical questions about the operation, factions, and Israeli elections. In the Brad Lander story, the <em>Journal</em> attributed the detention to Lander’s claim, <em>Al Jazeera English</em> used a passive construction (“detained in West Bank”) that removed the Israeli military as the actor, and <em>Al Jazeera Arabic</em> explicitly named “the occupation” as the detaining force while noting that 90 people were detained during the olive harvest. As earlier research by Satti (2020, 1) and AlSamrin (2017, iv) confirms, Arabic and English editions of <em>Al Jazeera</em> do not simply translate one another—they reflect distinct editorial priorities and political orientations tailored to different audiences.",
+     "<strong>Erasure of Palestinians as a people.</strong> Most striking of all, <strong>none of the 18 headlines used the word “Palestinian” or “Palestinians.”</strong> Foreign officials and Israeli leaders dominated the English headlines. In the attack on diplomats near Ramallah, all three outlets centered the European diplomats rather than the Palestinian olive-harvest community affected by settler violence. In the Lander detention, both English editions centered an American candidate while relegating the other 89 detained people to the background. Even when events directly impacted Palestinian farmers and villages, Palestinians appeared mostly as the unspoken setting for stories about outsiders.",
+     "<strong>Reinforcing old stereotypes through routine language.</strong> Jack Shaheen (2003, 172) documented how Hollywood repeatedly reduces Arabs to violent fanatics or figures of exotic wealth. James Zogby (2010) similarly challenges the “Angry Arab” myth and the “Lens of Islam” myth—the assumptions that Arabs share a single hostility toward the West or that religion explains everything in the region. Even in news about real events, repeating violence without context and nicknames like “Davos in the Desert” (used by both English outlets for Saudi Arabia’s Future Investment Initiative, whereas the Arabic edition used the official name) subtly keep those older tropes alive. Naming the land “Judea and Samaria” instead of the West Bank, or leaving the detaining authority out of a passive headline, works as a form of framing that shields state power and obscures the people living under it."
+    ]
+   },
+   {
+    "t": "h2",
+    "h": "6. Conclusion"
+   },
+   {
+    "t": "p",
+    "h": "Looking at the history of the IDF alongside modern news headlines reveals a continuous thread. From the early underground militias of Bar-Giora, Hashomer, and the Haganah, through the colonial deals and Jabotinsky’s “Iron Wall,” and into the 1948 merger of the Haganah, Irgun, and Lehi into the IDF, power was consolidated through force and justified by denying Palestinians recognition as a nation with equal rights. Today, that same asymmetry is maintained in the media. Discrepancies between English and Arabic reporting, passive constructions that hide the attacker, and headlines that fail to mention the word “Palestinian” even once all contribute to a narrow, distorted picture of the region."
+   },
+   {
+    "t": "p",
+    "h": "For readers, this means that no single outlet gives the whole story. Understanding Arab politics, history, and society requires reading across borders, questioning who is named and who is erased, and recognizing that the words chosen in a headline—just like the weapons forged in 1948—are deeply tied to global power and inequality."
+   },
+   {
+    "t": "h2",
+    "h": "References"
+   },
+   {
+    "t": "refs",
+    "items": [
+     "AlSamrin, Hamad. 2017. “A Comparison of News Coverage on the Arabic and English Versions of the Al Jazeera Websites.” Master’s thesis, Drexel University. <a href=\"https://doi.org/10.17918/etd-7757\">https://doi.org/10.17918/etd-7757</a>.",
+     "Balfour, Arthur James. 1917. Letter to Lord Rothschild (“Balfour Declaration”), November 2, 1917. Avalon Project, Yale Law School. <a href=\"https://avalon.law.yale.edu/20th_century/balfour.asp\">https://avalon.law.yale.edu/20th_century/balfour.asp</a>.",
+     "Bentley, Lawrence. 2026. “Part II: Before October 7, 2023.” Substack, October 8, 2026. <a href=\"https://milesandmilesahead.substack.com/p/part-ii-before-october-7-2023\">https://milesandmilesahead.substack.com/p/part-ii-before-october-7-2023</a>.",
+     "Herzl, Theodor. 1896. <em>The Jewish State</em>. Project Gutenberg eBook #25282. <a href=\"https://www.gutenberg.org/ebooks/25282\">https://www.gutenberg.org/ebooks/25282</a>.",
+     "Hoffman, Bruce. 2020. “The Bombing of the King David Hotel, July 1946.” <em>Small Wars &amp; Insurgencies</em> 31 (3): 594–611. <a href=\"https://doi.org/10.1080/09592318.2020.1726575\">https://doi.org/10.1080/09592318.2020.1726575</a>.",
+     "Hughes, Matthew. 2015. “Terror in Galilee: British-Jewish Collaboration and the Special Night Squads in Palestine during the Arab Revolt, 1938–39.” <em>Journal of Imperial and Commonwealth History</em> 43 (4): 590–610. <a href=\"https://doi.org/10.1080/03086534.2015.1083220\">https://doi.org/10.1080/03086534.2015.1083220</a>.",
+     "Jabotinsky, Ze’ev (Vladimir). 1923. “The Iron Wall (We and the Arabs).” <em>Rassvet</em>, November 4, 1923. <a href=\"https://www.jewishvirtuallibrary.org/quot-the-iron-wall-quot\">https://www.jewishvirtuallibrary.org/quot-the-iron-wall-quot</a>.",
+     "Lim, Preston Jordan. 2018. “The Prickly Thorn: A Re-evaluation of Orde Wingate and the Special Night Squads.” <em>Small Wars &amp; Insurgencies</em> 29 (1): 91–111. <a href=\"https://doi.org/10.1080/09592318.2018.1403749\">https://doi.org/10.1080/09592318.2018.1403749</a>.",
+     "Mark, Maya. 2022. “‘Son of Arabia, Son of Nazareth, and My Son’: Herut’s Stand on the Imposition of the Military Government 1948–1966.” <em>Middle Eastern Studies</em> 58 (4): 668–680. <a href=\"https://doi.org/10.1080/00263206.2021.1965994\">https://doi.org/10.1080/00263206.2021.1965994</a>.",
+     "Middle East Eye. 2024. “How Three Terrorist Groups Formed the Israeli Defence Forces.” <em>The Big Picture</em>, October 22, 2024. YouTube video, 31:17. <a href=\"https://www.youtube.com/watch?v=OCGtHMxNrXY\">https://www.youtube.com/watch?v=OCGtHMxNrXY</a>.",
+     "Satti, Mohamed A. 2020. “Al Jazeera Arabic and Al Jazeera English Websites: Agenda-Setting as a Means to Comparatively Analyze Online News Stories.” <em>Communication &amp; Society</em> 33 (1): 1–13. <a href=\"https://doi.org/10.15581/003.33.36535\">https://doi.org/10.15581/003.33.36535</a>.",
+     "Shaheen, Jack G. 2003. “Reel Bad Arabs: How Hollywood Vilifies a People.” <em>Annals of the American Academy of Political and Social Science</em> 588 (1): 171–193. <a href=\"https://doi.org/10.1177/0002716203588001011\">https://doi.org/10.1177/0002716203588001011</a>.",
+     "Shlaim, Avi. 1996. “The Fighting Family.” <em>London Review of Books</em> 18 (9), May 9, 1996. <a href=\"https://www.lrb.co.uk/the-paper/v18/n09/avi-shlaim/the-fighting-family\">https://www.lrb.co.uk/the-paper/v18/n09/avi-shlaim/the-fighting-family</a>.",
+     "Willis, Richard. n.d. “The Hebrew Insurgency in Palestine.” <em>History Today</em>. <a href=\"https://www.historytoday.com/author/richard-willis\">https://www.historytoday.com/author/richard-willis</a>.",
+     "Zogby, James. 2010. <em>Arab Voices: What They Are Saying to Us, and Why It Matters</em>. New York: Palgrave Macmillan."
+    ]
+   },
+   {
+    "t": "h2",
+    "h": "Headlines quoted"
+   },
+   {
+    "t": "refs",
+    "items": [
+     "Cloud, David S., and Feliz Solomon. 2026. “Netanyahu Calls for West Bank Lockdown After Deadly Attack.” <em>Wall Street Journal</em>, October 23, 2026. <a href=\"https://www.thecairoreview.com/book-reviews/arab-voices/\">Link</a>.",
+     "<em>Al Jazeera English</em>. 2026. “Israel preparing full lockdown of occupied West Bank after Hebron gunfight.” October 23, 2026. <a href=\"https://www.aljazeera.com/news/2026/10/23/israel-arrests-36-palestinians-in-the-west-bank-attacks-on-farmers-ramp-up\">Link</a>.",
+     "<em>Al Jazeera Arabic</em>. 2026. “The perpetrators, Netanyahu, the factions and the elections: 5 questions about the West Bank operation and its repercussions” (translated). October 23, 2026. <a href=\"https://www.aljazeera.net/news/2026/10/23/%D8%B9%D8%A7%D8%AC%D9%84-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D8%A8%D9%84%D8%A7%D8%BA-%D8%A3%D9%88%D9%84%D9%8A-%D8%B9%D9%86\">Link</a>.",
+     "De Avila, Joseph. 2026. “Congressional Candidate Brad Lander Says Israeli Military Detained Him in West Bank.” <em>Wall Street Journal</em>, October 21, 2026. <a href=\"https://www.wsj.com/politics/congressional-candidate-brad-lander-says-israeli-military-detained-him-in-west-bank-92a24ce8\">Link</a>.",
+     "<em>Al Jazeera English</em>. 2026. “US congressional candidate Brad Lander detained in West Bank.” October 21, 2026. <a href=\"https://www.aljazeera.com/news/2026/10/21/us-congressional-candidate-brad-lander-freed-after-west-bank-detention\">Link</a>.",
+     "<em>Al Jazeera Arabic</em>. 2026. “During the olive harvest, the occupation detains 90 people, among them Democratic candidate Brad Lander” (translated). October 21, 2026. <a href=\"https://www.aljazeera.net/news/2026/10/21/%D8%A3%D8%AB%D9%86%D8%A7%D8%A1-%D9%82%D8%B7%D9%81-%D8%A7%D9%84%D8%B2%D9%8A%D8%AA%D9%88%D9%86-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%8A%D8%AD%D8%AA%D8%AC%D8%B2-90\">Link</a>.",
+     "Kalin, Stephen, et al. 2026. “Saudi Arabia Postpones ‘Davos in the Desert’ Event Slated for Next Week.” <em>Wall Street Journal</em>, October 19, 2026. <a href=\"https://www.wsj.com/world/middle-east/saudi-arabia-decides-against-holding-in-person-investor-conference-d9f5e66b\">Link</a>.",
+     "<em>Al Jazeera English</em>. 2026. “Saudi Arabia cancels 2026 ‘Davos in the Desert’ amid Houthi attacks.” October 20, 2026. <a href=\"https://www.aljazeera.com/news/2026/10/20/saudi-arabia-cancels-2026-davos-in-the-desert-amid-houthi-attacks\">Link</a>.",
+     "<em>Al Jazeera Arabic</em>. 2026. “Saudi Arabia postpones Future Investment Initiative conference to 2027” (translated). October 19, 2026. <a href=\"https://www.aljazeera.net/ebusiness/2026/10/19/%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%A4%D8%AC%D9%84-%D9%85%D8%A4%D8%AA%D9%85%D8%B1-%D9%85%D8%A8%D8%A7%D8%AF%D8%B1%D8%A9-%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84\">Link</a>."
+    ]
+   }
+  ]
  }
 ];
